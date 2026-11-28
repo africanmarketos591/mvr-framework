@@ -1,6 +1,7 @@
 # Minimum Viable Relationships (MVR) Framework
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-0f6b45)](https://registry.modelcontextprotocol.io/?search=mvr)
+[![africanmarketos591/mvr-framework MCP server](https://glama.ai/mcp/servers/africanmarketos591/mvr-framework/badges/score.svg)](https://glama.ai/mcp/servers/africanmarketos591/mvr-framework)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17054819-blue)](https://doi.org/10.5281/zenodo.17054819)
 [![Glama Connector](https://img.shields.io/badge/Glama-remote%20connector-7c3aed)](https://glama.ai/mcp/connectors/io.github.africanmarketos591/mvr-api)
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-available-0055da)](https://rapidapi.com/africanmarketos591/api/mvr-framework-tm-api-african-market-os)
