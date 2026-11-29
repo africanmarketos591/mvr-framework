@@ -1,6 +1,8 @@
 # Kenya SACCO register
 
-Deployment `2026-11-29.register-watch.5`. Page: <https://africanmarketos.com/registers/kenya-saccos/>. Index of all registers: <https://africanmarketos.com/registers/>.
+Deployment `2026-11-29.register-watch.5`.
+
+> **Update, register-watch.6:** the 2025 edition is now recovered from Kenya Gazette Notice 657, and each list's Gazette notice is recorded. See [the retest response](kenya-registers-retest-response-2026-11-29.md); the 2025 section below describes the earlier build. Page: <https://africanmarketos.com/registers/kenya-saccos/>. Index of all registers: <https://africanmarketos.com/registers/>.
 
 AMOS now keeps a dated copy of a third Kenyan regulator list: the Sacco Societies Regulatory Authority's (SASRA) list of licensed and authorised SACCO societies. SASRA publishes one list per licence year on <https://www.sasra.go.ke/licensed-dt-saccos/>, and shows its publication date beside each download.
 

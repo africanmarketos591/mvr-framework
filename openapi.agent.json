@@ -102906,6 +102906,277 @@
         }
       }
     },
+    "/v1/licensing-registers/{register_id}/lookup": {
+      "get": {
+        "tags": [
+          "Licensing registers"
+        ],
+        "security": [],
+        "x-mvr-public-discovery-utility": true,
+        "operationId": "lookupLicensingRegister",
+        "summary": "Look up a name in one dated Kenyan regulator register",
+        "description": "Checks a name against a dated copy of a regulator list: ke-cbk-dcp (CBK Directory of Digital Credit Providers), ke-cbk-psp (CBK Directory of Authorized Payment Service Providers) or ke-sasra-sacco (SASRA list of licensed and authorised SACCO societies). listed is an exact name; possible_matches are candidates with a difference to verify; SACCO answers can be listed_restricted or listed_revoked. Every answer carries the directory date, source URL and SHA-256 and a permanent edition link. Not legal or financial advice and not identity verification.",
+        "parameters": [
+          {
+            "name": "register_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ke-cbk-dcp",
+                "ke-cbk-psp",
+                "ke-sasra-sacco"
+              ]
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": true,
+            "description": "Company, app, provider or society name, 2 to 120 characters.",
+            "schema": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 120
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Lookup answer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "contract_version",
+                    "status",
+                    "statement"
+                  ],
+                  "properties": {
+                    "contract_version": {
+                      "type": "string"
+                    },
+                    "register_id": {
+                      "type": "string"
+                    },
+                    "query": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "listed",
+                        "listed_restricted",
+                        "listed_revoked",
+                        "possible_matches",
+                        "not_listed_by_this_name",
+                        "query_too_generic",
+                        "invalid_query",
+                        "register_unavailable"
+                      ]
+                    },
+                    "standing": {
+                      "type": "string"
+                    },
+                    "standing_reason": {
+                      "type": "string"
+                    },
+                    "matches": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "no": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "trading_as": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "date_licensed": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "services": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "schedule": {
+                            "type": "string"
+                          },
+                          "standing": {
+                            "type": "string"
+                          },
+                          "standing_reason": {
+                            "type": "string"
+                          },
+                          "county": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "match_type": {
+                            "type": "string",
+                            "enum": [
+                              "product_of_company",
+                              "legal_name_variant",
+                              "category_conflict",
+                              "legal_name",
+                              "trading_name",
+                              "trading_name_with_company_suffix",
+                              "spacing_variant",
+                              "partial_words",
+                              "previous_name",
+                              "society_name"
+                            ]
+                          },
+                          "difference": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "statement": {
+                      "type": "string"
+                    },
+                    "register": {
+                      "type": "object",
+                      "properties": {
+                        "regulator": {
+                          "type": "string"
+                        },
+                        "register": {
+                          "type": "string"
+                        },
+                        "source_updated_on": {
+                          "type": "string"
+                        },
+                        "checked_at": {
+                          "type": "string"
+                        },
+                        "entry_count": {
+                          "type": "integer"
+                        },
+                        "source_url": {
+                          "type": "string"
+                        },
+                        "source_sha256": {
+                          "type": "string"
+                        },
+                        "edition_permalink": {
+                          "type": "string"
+                        },
+                        "page": {
+                          "type": "string"
+                        },
+                        "licence_year": {
+                          "type": "integer"
+                        },
+                        "gazette": {
+                          "type": "object",
+                          "nullable": true
+                        }
+                      }
+                    },
+                    "edition_permalink": {
+                      "type": "string"
+                    },
+                    "boundary": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "invalid_query: fewer than 2 or more than 120 characters"
+          },
+          "503": {
+            "description": "register_unavailable"
+          }
+        }
+      }
+    },
+    "/v1/licensing-registers/lookup": {
+      "get": {
+        "tags": [
+          "Licensing registers"
+        ],
+        "security": [],
+        "x-mvr-public-discovery-utility": true,
+        "operationId": "lookupAllLicensingRegisters",
+        "summary": "Look up a name in all three dated Kenyan regulator registers",
+        "description": "Runs the same lookup against every register and returns each answer, with status set to the strongest result. Read the register that matches the activity: digital credit, payment services or SACCO business need different permissions.",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "required": true,
+            "description": "Company, app, provider or society name, 2 to 120 characters.",
+            "schema": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 120
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One answer per register",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "status",
+                    "results"
+                  ],
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "listed",
+                        "listed_restricted",
+                        "listed_revoked",
+                        "possible_matches",
+                        "not_listed_by_this_name",
+                        "query_too_generic",
+                        "invalid_query",
+                        "register_unavailable"
+                      ]
+                    },
+                    "registers_checked": {
+                      "type": "integer"
+                    },
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "statement": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "invalid_query"
+          }
+        }
+      }
+    },
     "/v1/auth-check": {
       "post": {
         "summary": "Verify API key, operational plan (STANDARD/ENTERPRISE), active response profile, and public sandbox policy when X-API-Key is the demo key.",
@@ -126985,7 +127256,7 @@
     }
   },
   "response_meta": {
-    "deployment_revision": "2026-11-29.register-watch.5"
+    "deployment_revision": "2026-11-29.register-watch.7"
   },
   "response_contract_version": "2026-05-01.v1"
 }
