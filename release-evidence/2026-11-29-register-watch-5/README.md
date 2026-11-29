@@ -21,8 +21,10 @@ The change and its limits are described in [`docs/kenya-sacco-register-2026-11-2
 
 Several suites exit non-zero because they hold known misses. Each has the same count and the same misses as on `.3`; `compare-register-watch-3.json` lists them side by side.
 
-**SASRA read live, in two steps.** SASRA's download page takes about 20 seconds to answer. On the replaced build , a single refresh step timed out ( at 13:47:49 UTC), so the SACCO page served the seed copy and said so. On , after the one-hour backoff from that failure ended, the first request started the page step: at 14:54:46 UTC the Worker found the 2026 list and its publication date, 13 March 2026. After the five-minute claim, the next request started the file step: at 15:07:11 UTC the Worker read the file, and its SHA-256 matched the seed's 2026 list (). From then on the data file reports . Each request and its result is in .
+**SASRA read live, in two steps.** SASRA's download page takes about 20 seconds to answer. On the replaced build `.4`, a single refresh step timed out (`REGISTER_TIMEOUT` at 13:47:49 UTC), so the SACCO page served the seed copy and said so. On `.5`, after the one-hour backoff from that failure ended, the first request started the page step: at 14:54:46 UTC the Worker found the 2026 list and its publication date, 13 March 2026. After the five-minute claim, the next request started the file step: at 15:07:11 UTC the Worker read the file, and its SHA-256 matched the seed's 2026 list (`status: unchanged`). From then on the data file reports `served_from: live`. Each request and its result is in `sacco-live-read.json`.
 
-**Register checks.**  passed 40 of 40, run before SASRA's backoff ended, so its SACCO row records the seed copy. The CBK directories were read live; their files are unchanged since earlier today.
+**Register checks.** `register-live.json` passed 40 of 40. It ran before SASRA's backoff ended, so its SACCO row records the seed copy. The CBK directories were read live; their files are unchanged since earlier today.
+
+**Correction.** The first commit of this folder carried this section with its code-formatted words lost and left out `sacco-live-read.json`; the following commit restored both.
 
 Receiver results come from AMOS-operated stores. They do not establish buyer operation or production authority.
