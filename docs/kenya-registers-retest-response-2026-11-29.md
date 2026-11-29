@@ -1,6 +1,6 @@
 # Kenya registers: response to the 29 November retest
 
-Deployment `2026-11-29.register-watch.6`. Registers: <https://africanmarketos.com/registers/>.
+Deployment `2026-11-29.register-watch.7`. Registers: <https://africanmarketos.com/registers/>.
 
 An outside retest of all three live registers found two problems that affect every register and a gap in the SACCO history. Each finding below was reproduced before changing anything, and each is now a test in `scripts/test-licensing-register.mjs`.
 
@@ -45,7 +45,7 @@ The change history now runs 2024 → 2025 → 2026. The renames (Safaricom Sacco
 - `register.list_uploaded_on`: the date SASRA uploaded the file (13 March 2026);
 - `register.licence_period`.
 
-Change records carry `effective_date`, the start of the newer list's licence year (2026-01-01), plus both lists' Gazette notices. They no longer use the upload date. The lists do not say when during a year a standing changed. News coverage reports 11 August 2025 as the effective date of Kumbukumbu's deposit-taking licence, but AMOS has not yet retrieved the SASRA or Gazette notice for it. So the change record leaves the society's own effective date empty and says why.
+Change records carry `effective_date`, the start of the newer list's licence year (2026-01-01), plus both lists' Gazette notices. They no longer use the upload date. Each SACCO edition file (`editions/<date>.json`) and the editions index carry the same fields: `licence_year`, `effective_date`, `list_uploaded_on`, `gazette` and, for 2025, `corrections`, which names Good Hope Sacco and its Gazette source. The lists do not say when during a year a standing changed. News coverage reports 11 August 2025 as the effective date of Kumbukumbu's deposit-taking licence, but AMOS has not yet retrieved the SASRA or Gazette notice for it. So the change record leaves the society's own effective date empty and says why.
 
 **Ended permissions say why.** Revoked entries carry `standing_reason`, read from their schedule's heading. Nufaika is `ceased_on_merger`: it ceased business on merging its membership with another regulated SACCO, and its licence was revoked on expiry. PESA Sacco is `authorisation_expired`: it did not renew its authorisation, which expired and was automatically revoked. The reason leads the statement, the result card and the JSON.
 
@@ -61,6 +61,12 @@ Change records carry `effective_date`, the start of the newer list's licence yea
 - **One lookup across all three registers.** `GET /v1/licensing-registers/lookup?name=` returns each register's answer, with `status` set to the strongest result. The `/registers/` index has a search box that uses it. Searching "Safaricom" shows the payment provider entry and, in the SACCO list, the former Safaricom Sacco's rename.
 - **The MVR Atlas carries the registers as live fact nodes.** <https://africanmarketos.com/atlas/> now has a "Live Regulator Registers" section showing each register's edition, entry count, last read and source SHA-256, with a search box. `/.well-known/mvr-atlas.json` lists the registers under `regulator_registers`. The Atlas's two corridor nodes are unchanged.
 - **Stored histories follow the seed.** Change records copied from an older seed are replaced by the current seed's records when served, so a recovered edition reaches the feeds at once.
+
+Build `2026-11-29.register-watch.6` was replaced by `.7` before merging. Its live check passed 51 of 54 rows:
+
+- **Edition files.** The 2025 edition file carried each corrected row's source but no top-level `corrections`, Gazette notice or licence year, and it dated SACCO editions by upload date.
+- **Timing.** One row read the stored copy while the parser's automatic re-read was still running. That re-read finished seconds later.
+- **Stale expectation.** One row in the check itself still expected the earlier parser.
 
 ## Not done in this release
 
