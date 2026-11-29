@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "deployment_revision": "2026-11-29.register-watch.2",
+  "checked_at": "2026-11-29T09:28:26.964Z",
+  "rows": 19,
+  "passed": 17,
+  "failed": [
+   "data file read live by the new parser",
+   "change feeds"
+  ],
+  "served_from": null,
+  "boundary": "Public register surfaces and first-call checks on production. A lookup is a dated copy of a regulator list, not advice or identity verification."
+ },
+ "rows": [
+  {
+   "name": "data file read live by the new parser",
+   "passed": false,
+   "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'cbk-dcp-directory/1'\n- 'cbk-dcp-directory/2'\n                     ^\n"
+  },
+  {
+   "name": "lookup Tala",
+   "passed": true,
+   "detail": {
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on a trading name the regulator publishes.",
+    "matches": [
+     "108:trading_name"
+    ]
+   }
+  },
+  {
+   "name": "lookup Inventure Mobile Ltd",
+   "passed": true,
+   "detail": {
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on the licensed company name.",
+    "matches": [
+     "108:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "lookup Tala Limited",
+   "passed": true,
+   "detail": {
+    "statement": "No licensed company has this name. \"Tala\" is a trading name of \"Inventure Mobile Limited\" (entry 108); confirm that this is the entity meant. 1 candidate in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "108:trading_name_with_company_suffix"
+    ]
+   }
+  },
+  {
+   "name": "lookup Flash Pesa",
+   "passed": true,
+   "detail": {
+    "statement": "No entry has exactly this name. \"Ambush Capital Limited\" (trading as FlashPesa), entry 13, has the same letters spaced differently; confirm it is the entity meant. 2 candidates in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "13:spacing_variant",
+     "92:partial_words"
+    ]
+   }
+  },
+  {
+   "name": "lookup FlashPesa",
+   "passed": true,
+   "detail": {
+    "statement": "\"Ambush Capital Limited\" (trading as FlashPesa) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 13, licensed on 2024-10-01; matched on a trading name the regulator publishes.",
+    "matches": [
+     "13:trading_name"
+    ]
+   }
+  },
+  {
+   "name": "lookup Fast Credit",
+   "passed": true,
+   "detail": {
+    "statement": "\"Nawiri African Sprouts Ltd\" (trading as Fast Credit) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 178, licensed on 2025-06-05; matched on a trading name the regulator publishes.",
+    "matches": [
+     "178:trading_name"
+    ]
+   }
+  },
+  {
+   "name": "lookup Credit Limited",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in lender names. Add the distinctive part of the name.",
+    "matches": []
+   }
+  },
+  {
+   "name": "lookup ZZZ Sample Lookup",
+   "passed": true,
+   "detail": {
+    "statement": "No entry with this name appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29. The directory lists licensed company names and some trading names; an app can use a different name. Banks and microfinance banks are licensed separately and do not appear in it. Check the regulator's lists before concluding anything.",
+    "matches": []
+   }
+  },
+  {
+   "name": "lookup x",
+   "passed": true,
+   "detail": {
+    "statement": "Give a company or app name of 2 to 120 characters.",
+    "matches": []
+   }
+  },
+  {
+   "name": "lookup Flash finds both lenders",
+   "passed": true
+  },
+  {
+   "name": "result card under the search box, shareable and server-rendered",
+   "passed": true,
+   "detail": {
+    "bytes": 43389
+   }
+  },
+  {
+   "name": "permanent editions",
+   "passed": true,
+   "detail": {
+    "editions": [
+     "2026-09-29 (seed)",
+     "2026-08-14 (seed)",
+     "2026-07-09 (seed)"
+    ]
+   }
+  },
+  {
+   "name": "change feeds",
+   "passed": false,
+   "error": "The expression evaluated to a falsy value:\n\n  assert.ok(c.changes.length >= 2 && c.changes.every(x => x.from_source_url && x.to_source_url && x.amos_observed_at))\n"
+  },
+  {
+   "name": "discovery files name the register",
+   "passed": true
+  },
+  {
+   "name": "MCP: buyer and lender checks the lender",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named lender \"Inventure Mobile\": \"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on the licensed company name."
+   }
+  },
+  {
+   "name": "MCP: applicant with Tala as the lender checks Tala",
+   "passed": true
+  },
+  {
+   "name": "MCP: Tala Limited as the evaluated lender asks for verification",
+   "passed": true
+  },
+  {
+   "name": "MCP: outside Kenya is unchanged",
+   "passed": true
+  }
+ ]
+}
