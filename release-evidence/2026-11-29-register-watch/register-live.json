@@ -1,0 +1,117 @@
+{
+ "summary": {
+  "deployment_revision": "2026-11-29.register-watch.1",
+  "checked_at": "2026-11-29T07:12:10.211Z",
+  "rows": 12,
+  "passed": 12,
+  "failed": [],
+  "served_from": "live",
+  "boundary": "Public register surfaces and first-call checks on production. A lookup is a dated copy of a regulator list, not advice or identity verification."
+ },
+ "rows": [
+  {
+   "name": "data file",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "source_updated_on": "2026-09-29",
+    "entry_count": 281,
+    "checked_at": "2026-11-29T07:11:47.459Z",
+    "last_check": {
+     "at": "2026-11-29T07:11:47.964Z",
+     "status": "unchanged",
+     "source_updated_on": "2026-09-29"
+    },
+    "source_sha256": "2baf740a53ffc194aa99001fd81ceee81fffe65a1783468da636109fa4aaacc8",
+    "changes": [
+     {
+      "from": "2026-08-14",
+      "to": "2026-09-29",
+      "added": 29,
+      "removed": 0,
+      "renamed": 0
+     },
+     {
+      "from": "2026-07-09",
+      "to": "2026-08-14",
+      "added": 0,
+      "removed": 0,
+      "renamed": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "page",
+   "passed": true,
+   "detail": {
+    "bytes": 33244,
+    "title": "Licensed digital lenders in Kenya: CBK directory updated 29 September 2026 | African Market OS"
+   }
+  },
+  {
+   "name": "redirect from /registers",
+   "passed": true
+  },
+  {
+   "name": "lookup Tala",
+   "passed": true,
+   "detail": {
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30."
+   }
+  },
+  {
+   "name": "lookup Inventure Mobile Limited",
+   "passed": true,
+   "detail": {
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30."
+   }
+  },
+  {
+   "name": "lookup Branch",
+   "passed": true,
+   "detail": {
+    "statement": "No entry with this name appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29. The directory lists licensed company names and some trading names; an app can use a different name. Banks and microfinance banks are licensed separately and do not appear in it. Check the regulator's lists before concluding anything."
+   }
+  },
+  {
+   "name": "lookup Credit Finance",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in lender names. Add the distinctive part of the name."
+   }
+  },
+  {
+   "name": "lookup x",
+   "passed": true,
+   "detail": {
+    "statement": "Give a company or app name of 2 to 120 characters."
+   }
+  },
+  {
+   "name": "discovery files list the page",
+   "passed": true
+  },
+  {
+   "name": "MCP first call carries the check",
+   "passed": true,
+   "detail": {
+    "status": "activation_ready",
+    "check": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30.",
+    "text_length": 3045
+   }
+  },
+  {
+   "name": "MCP first call outside Kenya is unchanged",
+   "passed": true
+  },
+  {
+   "name": "REST first call carries the check",
+   "passed": true,
+   "detail": {
+    "status": "activation_ready",
+    "check": "\"Zenka Digital Limited\" appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 279, licensed on 2023-03-27."
+   }
+  }
+ ]
+}
