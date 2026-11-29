@@ -1,6 +1,6 @@
 # Kenya registers: response to the 29 November retest
 
-Deployment `2026-11-29.register-watch.7`. Registers: <https://africanmarketos.com/registers/>.
+Deployment `2026-11-29.register-watch.8`. Registers: <https://africanmarketos.com/registers/>.
 
 An outside retest of all three live registers found two problems that affect every register and a gap in the SACCO history. Each finding below was reproduced before changing anything, and each is now a test in `scripts/test-licensing-register.mjs`.
 
@@ -67,6 +67,20 @@ Build `2026-11-29.register-watch.6` was replaced by `.7` before merging. Its liv
 - **Edition files.** The 2025 edition file carried each corrected row's source but no top-level `corrections`, Gazette notice or licence year, and it dated SACCO editions by upload date.
 - **Timing.** One row read the stored copy while the parser's automatic re-read was still running. That re-read finished seconds later.
 - **Stale expectation.** One row in the check itself still expected the earlier parser.
+
+## Register-watch.8: the SACCO register follows the same exactness rule
+
+A check of the live `.7` build against the retest's own rule ("across all three registers") found the SACCO register still short of it:
+
+| Search | On .7 | Now |
+|---|---|---|
+| Stima DT Sacco PLC | Listed: Stima DT, Schedule I | `possible_matches`, `legal_name_variant`, difference "The search says PLC where the register says Limited." |
+| Stima Kenya DT Sacco | Not listed by this name | `possible_matches`, `legal_name_variant`, difference "The search adds “Kenya”." |
+| Stima Non-WDT Sacco PLC | `possible_matches`, `category_conflict`: the difference named the category only | `possible_matches`, `legal_name_variant`: the difference names the legal form and the category |
+
+The cause: SACCO names are compared without the words Sacco, Society, DT, Regulated and Non-WDT, and that path never checked the legal form. SACCO names also keep the word Kenya, which is part of many society names, so an added Kenya matched nothing at all. Now a SACCO search that names a legal form other than Limited, or adds a country word to a listed name, is a candidate with its difference. Every society is registered as Limited, so "Ltd", "Limited" and no legal form at all stay exact. "Co" in "Co-operative" is not read as a legal form. A sweep of every society in the current list, as written, with Limited for Ltd, and with "Sacco Society Ltd" shortened to "Sacco", found no name that stopped matching exactly (1,077 names).
+
+The match-type meanings now follow the register. A SACCO answer explains `legal_name` as "the society name as SASRA lists it" and never says "licensed company name"; the SACCO data file lists only the match types a SACCO answer can carry. The CBK meaning of `legal_name` previously said "ignoring company suffixes such as Limited or Ltd", which the .6 rule made inexact: it now says that Ltd and Limited count as one legal form, that leaving out the legal form or a country word still matches, and that adding one or naming another form is a `legal_name_variant`. Each register page's developer section gives the same rule with a worked example.
 
 ## Not done in this release
 
