@@ -1,0 +1,205 @@
+{
+ "summary": {
+  "deployment_revision": "2026-11-29.register-watch.3",
+  "checked_at": "2026-11-29T11:41:06.799Z",
+  "rows": 26,
+  "passed": 26,
+  "failed": [],
+  "psp_served_from": "live",
+  "dcp_served_from": "live",
+  "boundary": "Public register surfaces and first-call checks on production. A lookup is a dated copy of a regulator list, not advice or identity verification."
+ },
+ "rows": [
+  {
+   "name": "psp: data file read live from CBK by the new parser",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "source_updated_on": "2026-08-10",
+    "entry_count": 44,
+    "source_sha256": "d3bca08ea5b39d61092404fe8bb1f1740cd937cf0b77c899b67ee1b7020faace",
+    "same_file_as_seed": true,
+    "retrieved_at": "2026-11-29T10:45:00Z",
+    "checked_at": "2026-11-29T11:40:39.129Z",
+    "last_check": {
+     "at": "2026-11-29T11:40:40.518Z",
+     "status": "unchanged",
+     "source_updated_on": "2026-08-10"
+    }
+   }
+  },
+  {
+   "name": "psp lookup Pesapal Limited",
+   "passed": true,
+   "detail": {
+    "statement": "\"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01; matched on the licensed company name. Approved services as CBK lists them: to process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "11:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Safaricom",
+   "passed": true,
+   "detail": {
+    "statement": "\"Safaricom PLC\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 1, first licensed on 2016-01-01; matched on the licensed company name. Approved services as CBK lists them: to issue, process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "1:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Airtel Money",
+   "passed": true,
+   "detail": {
+    "statement": "\"Airtel Money Kenya Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 2, first licensed on 2022-01-21; matched on the licensed company name. Approved services as CBK lists them: to issue, process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "2:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Pesa Pal",
+   "passed": true,
+   "detail": {
+    "statement": "No entry has exactly this name. \"Pesapal Limited\", entry 11, has the same letters spaced differently; confirm it is the entity meant. 1 candidate in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "11:spacing_variant"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Paystack",
+   "passed": true,
+   "detail": {
+    "statement": "No entry has exactly this name. 1 candidate in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "21:partial_words"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Mobile Money",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in payment provider names. Add the distinctive part of the name, or search the company that runs the app or wallet.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp lookup M-Pesa",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in payment provider names. Add the distinctive part of the name, or search the company that runs the app or wallet.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp lookup Example Unlisted Wallet",
+   "passed": true,
+   "detail": {
+    "statement": "No entry with this name appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10. The directory lists authorised providers by company name; an app, wallet or payment brand can belong to a company with another name, and a merchant that takes payments through an authorised provider is not listed itself. CBK lists banks separately. Check the regulator's lists before concluding anything.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp lookup x",
+   "passed": true,
+   "detail": {
+    "statement": "Give a company or app name of 2 to 120 characters.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp: page with result card, services table, irregular files and no contacts",
+   "passed": true,
+   "detail": {
+    "bytes": 26335
+   }
+  },
+  {
+   "name": "psp: permanent editions and change feeds",
+   "passed": true,
+   "detail": {
+    "editions": [
+     "2026-08-10 (seed)",
+     "2026-06-17 (seed)",
+     "2026-05-15 (seed)"
+    ],
+    "changes": [
+     "2026-06-17>2026-08-10 +1 -0 ~0 s0",
+     "2026-05-15>2026-06-17 +1 -0 ~0 s0"
+    ]
+   }
+  },
+  {
+   "name": "index page lists both registers",
+   "passed": true
+  },
+  {
+   "name": "discovery files name both registers",
+   "passed": true,
+   "detail": {
+    "llms_chars": 7995
+   }
+  },
+  {
+   "name": "dcp: data file read live by its parser",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "source_updated_on": "2026-09-29",
+    "entry_count": 281,
+    "checked_at": "2026-11-29T09:28:21.866Z"
+   }
+  },
+  {
+   "name": "dcp lookup Tala",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Tala Limited",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Flash Pesa",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Credit Limited",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup x",
+   "passed": true
+  },
+  {
+   "name": "dcp: page links the payment register and keeps its card",
+   "passed": true
+  },
+  {
+   "name": "MCP: a payments decision checks the named payment provider",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named payment provider \"Pesapal\": \"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01; matched on the licensed company name. Approved services as CBK lists them: to process,",
+    "status": "activation_ready"
+   }
+  },
+  {
+   "name": "MCP: a credit decision that only mentions repayments gets the lender check alone",
+   "passed": true
+  },
+  {
+   "name": "MCP: a credit decision naming a lender and a payment provider checks both",
+   "passed": true
+  },
+  {
+   "name": "MCP: buyer and lender still checks the lender",
+   "passed": true
+  },
+  {
+   "name": "MCP: outside Kenya is unchanged",
+   "passed": true
+  }
+ ]
+}

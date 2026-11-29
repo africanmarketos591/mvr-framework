@@ -157,3 +157,13 @@ To answer whether a Kenyan lender or loan app is licensed, use the dated copy of
 3. Buyer and lender: when a question names a buyer and a lender, check the lender. mvr_first_call does this for Kenyan credit-adjacent decisions and reports party_checked, party_role and role_basis.
 
 Cite CBK and the directory date. Absence by name is not proof of being unlicensed. Permanent edition copies and a changes feed are listed at https://africanmarketos.com/registers/kenya-digital-credit-providers/editions.json. A factual lookup can end there; a partnership or rollout decision continues to mvr_first_call.
+
+## Kenya authorised payment service providers
+
+To answer whether a Kenyan payment provider is authorised, and for which services, use the dated copy of the Central Bank of Kenya Directory of Authorized Payment Service Providers: https://africanmarketos.com/registers/kenya-payment-service-providers/
+
+1. Company name: GET https://africanmarketos.com/v1/licensing-registers/ke-cbk-psp/lookup?name=Pesapal%20Limited returns listed (entry 11) with the approved services CBK lists.
+2. Product names: search the company, not the product. ?name=Safaricom returns Safaricom PLC; ?name=M-Pesa returns query_too_generic.
+3. Payments decisions: mvr_first_call adds payment_provider_register_check for Kenyan payments questions and checks the payment provider the request names (payment_provider, psp, "X as the payment provider" or "use X to collect payments").
+
+Cite CBK and the "as at" date. A business that takes payments through an authorised provider is not listed itself. Both registers are indexed at https://africanmarketos.com/registers/.
