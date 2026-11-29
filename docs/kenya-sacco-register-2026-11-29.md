@@ -1,6 +1,6 @@
 # Kenya SACCO register
 
-Deployment `2026-11-29.register-watch.4`. Page: <https://africanmarketos.com/registers/kenya-saccos/>. Index of all registers: <https://africanmarketos.com/registers/>.
+Deployment `2026-11-29.register-watch.5`. Page: <https://africanmarketos.com/registers/kenya-saccos/>. Index of all registers: <https://africanmarketos.com/registers/>.
 
 AMOS now keeps a dated copy of a third Kenyan regulator list: the Sacco Societies Regulatory Authority's (SASRA) list of licensed and authorised SACCO societies. SASRA publishes one list per licence year on <https://www.sasra.go.ke/licensed-dt-saccos/>, and shows its publication date beside each download.
 
@@ -44,6 +44,12 @@ The 2025 list states 178 deposit-taking societies but its Schedule I lists 177 r
 - **Added (4) and no longer listed (4).** Two of those no longer listed had their authorisation expire during 2025, as SASRA's 2025 list records. The other two were already in the 2024 list's schedule of licences not renewed.
 
 A lookup of a former name, such as `Safaricom Sacco`, returns the renamed society as a candidate to verify (`match_type` `previous_name`), with the basis of the pairing.
+
+## Reading SASRA's site
+
+SASRA's download page takes about 20 seconds to answer, and its list file about 11. A background refresh on Cloudflare Workers has about 30 seconds after the response is sent. So for this register the page and the file are read in separate steps: the page at most weekly, giving the current file's address, year and publication date, and the file daily from that address. After a failed attempt, any register waits an hour before trying again. While a register has no stored copy yet, its first visitor gets the seed straight away and the first read runs in the background.
+
+Build `2026-11-29.register-watch.4` was replaced by `.5` before merging. Its live check passed, but its single-step refresh timed out on SASRA's slow page, so the page served the seed copy and labelled it as such.
 
 ## Reading SASRA's files
 
