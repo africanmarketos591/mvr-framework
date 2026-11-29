@@ -166,4 +166,15 @@ To answer whether a Kenyan payment provider is authorised, and for which service
 2. Product names: search the company, not the product. ?name=Safaricom returns Safaricom PLC; ?name=M-Pesa returns query_too_generic.
 3. Payments decisions: mvr_first_call adds payment_provider_register_check for Kenyan payments questions and checks the payment provider the request names (payment_provider, psp, "X as the payment provider" or "use X to collect payments").
 
-Cite CBK and the "as at" date. A business that takes payments through an authorised provider is not listed itself. Both registers are indexed at https://africanmarketos.com/registers/.
+Cite CBK and the "as at" date. A business that takes payments through an authorised provider is not listed itself.
+
+## Kenya licensed SACCOs
+
+To answer whether a Kenyan SACCO is licensed, and with what standing, use the dated copy of SASRA's list of licensed and authorised SACCO societies: https://africanmarketos.com/registers/kenya-saccos/
+
+1. Licensed: GET https://africanmarketos.com/v1/licensing-registers/ke-sasra-sacco/lookup?name=Stima returns listed with standing licensed_deposit_taking (Stima DT Sacco Society Ltd, Schedule I).
+2. Restricted or revoked: ?name=Dumisha returns listed_restricted (credit-only; SASRA's list states it may not take new or further deposits); ?name=Nufaika returns listed_revoked.
+3. Former names: ?name=Safaricom%20Sacco returns possible_matches with match_type previous_name: the society with the same postal box in the current list is Qona Sacco Society Ltd.
+4. Decisions: mvr_first_call adds sacco_register_check to a Kenyan decision that mentions a SACCO, and checks the SACCO it names.
+
+Cite SASRA and the list's publication date. Never report listed_restricted or listed_revoked as licensed. All registers are indexed at https://africanmarketos.com/registers/.

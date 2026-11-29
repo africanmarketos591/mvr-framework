@@ -163,6 +163,7 @@ function loadFont(ctx,dict,budget,cache){
     const table=[...(BASE_ENCODINGS[baseName]||(['Symbol','ZapfDingbats'].includes(base)?new Array(256).fill(null):symbolic&&subtype==='TrueType'?asciiBase():subtype==='Type1'&&!baseName?STANDARD:WIN_ANSI))];
     if(enc instanceof PDFDict){const diffs=dictGet(ctx,enc,'Differences');if(diffs instanceof PDFArray){let code=0;for(const raw of diffs.asArray()){const x=resolve(ctx,raw);if(x instanceof PDFNumber)code=x.asNumber();else if(x instanceof PDFName){if(code>=0&&code<256){font.encodingNames[code]=nameOf(x);table[code]=glyphToUnicode(nameOf(x));}code++;}}}}
     font.byteTable=table;
+    if(cache.simpleOneByte){font.codeBytes=[1];font.ranges=undefined;}
   }
   cache.set(dict,font);return font;
 }
@@ -268,7 +269,10 @@ function signatures(ctx,catalog,length){
 }
 
 // Extracts the text layer. Throws coded errors; never returns partial text.
-export async function extractPdfText(input){
+// options.simpleFontCodes 'one_byte' reads every simple (non-composite) font as one-byte codes, as the PDF format defines
+// them, even when its ToUnicode map declares a two-byte code space; some producers write <0000> <FFFF> there. Off by
+// default, so the default output, and every receipt that binds it, is unchanged; when on, the result names the profile.
+export async function extractPdfText(input,{simpleFontCodes=null}={}){
   const bytes=input instanceof Uint8Array?input:new Uint8Array(input);
   if(bytes.length>PDF_TEXT_LIMITS.max_bytes)fail('PDF_SIZE_LIMIT');
   const head=new TextDecoder('latin1').decode(bytes.subarray(0,1024));const version=/%PDF-(\d\.\d)/.exec(head);
@@ -279,12 +283,13 @@ export async function extractPdfText(input){
   try{doc=await PDFDocument.load(bytes,{ignoreEncryption:false,updateMetadata:false,throwOnInvalidObject:false,parseSpeed:ParseSpeeds.Fastest,capNumbers:true});}
   catch(error){if(ours(error))throw error;if(/encrypt/i.test(error?.name+' '+error?.message))fail('PDF_ENCRYPTED');fail('PDF_PARSE_FAILED');}
   if(doc.isEncrypted)fail('PDF_ENCRYPTED');
-  try{return extractLoaded(doc,bytes,version[1]);}catch(error){if(ours(error))throw error;fail('PDF_CONTENT_INVALID');}
+  if(simpleFontCodes!==null&&simpleFontCodes!=='one_byte')fail('PDF_OPTION_INVALID');
+  try{return extractLoaded(doc,bytes,version[1],simpleFontCodes==='one_byte');}catch(error){if(ours(error))throw error;fail('PDF_CONTENT_INVALID');}
 }
-function extractLoaded(doc,bytes,pdfVersion){
+function extractLoaded(doc,bytes,pdfVersion,simpleOneByte=false){
   const ctx=doc.context,pages=doc.getPages();
   if(!pages.length)fail('PDF_NO_PAGES');if(pages.length>PDF_TEXT_LIMITS.max_pages)fail('PDF_PAGE_LIMIT');
-  const budget={content_left:PDF_TEXT_LIMITS.max_content_bytes,operations_left:PDF_TEXT_LIMITS.max_operations},fontCache=new Map(),out=[];let glyphs=0,unmapped=0,text='';
+  const budget={content_left:PDF_TEXT_LIMITS.max_content_bytes,operations_left:PDF_TEXT_LIMITS.max_operations},fontCache=Object.assign(new Map(),{simpleOneByte}),out=[];let glyphs=0,unmapped=0,text='';
   for(const [index,page] of pages.entries()){
     const node=page.node,resources=inherited(ctx,node,'Resources'),contents=dictGet(ctx,node,'Contents'),sink=makeSink();
     const parts=contents instanceof PDFArray?contents.asArray().map(x=>resolve(ctx,x)):[contents];
@@ -297,7 +302,7 @@ function extractLoaded(doc,bytes,pdfVersion){
   }
   if(glyphs<PDF_TEXT_LIMITS.min_glyphs||!text.trim())fail('PDF_TEXT_LAYER_MISSING');
   if(unmapped/glyphs>PDF_TEXT_LIMITS.max_unmapped_ratio)fail('PDF_TEXT_UNRELIABLE',{glyphs,unmapped});
-  return {extractor:PDF_TEXT_EXTRACTOR,pdf_version:pdfVersion,page_count:pages.length,pages:out,text,glyph_count:glyphs,unmapped_glyph_count:unmapped,signatures:signatures(ctx,doc.catalog,bytes.length),
+  return {extractor:PDF_TEXT_EXTRACTOR,...(simpleOneByte?{extraction_profile:'simple_font_one_byte_codes'}:{}),pdf_version:pdfVersion,page_count:pages.length,pages:out,text,glyph_count:glyphs,unmapped_glyph_count:unmapped,signatures:signatures(ctx,doc.catalog,bytes.length),
     limits:{...PDF_TEXT_LIMITS},scope:'Page content text layer only. No OCR, annotation or form-field text. Offsets are UTF-16 code units in this text.'};
 }
 // Locates the pages a UTF-16 range falls on.
