@@ -1,0 +1,65 @@
+{
+  "revision": "2026-11-29.register-watch.8",
+  "manifest": "MVRRM-239d33ef99eed2eea1fa8928f355dff5",
+  "started_at": "2026-11-29T19:50:16.356Z",
+  "buyer_operated": false,
+  "decisions": [
+    {
+      "surface": "REST",
+      "profile": "strict_calibrated",
+      "effect_id": "receiver-9-83e73f",
+      "outer_effect_sha256": "9092a92b945ce0e2dbed4cfacc08be3866a4b22d8fdf040c85b361eb49243399",
+      "binding_sha256": "0d5adac7e10da04c75a3644ef74eac024fe3a33da4f4325fb092009e63f2d238",
+      "normative_sha256": "cb4563cfef114cceadacce298605d846451b9c9e83053c0066772711242b4cd4"
+    },
+    {
+      "surface": "MCP",
+      "profile": "strict_calibrated",
+      "effect_id": "receiver-9-83e73f",
+      "outer_effect_sha256": "9092a92b945ce0e2dbed4cfacc08be3866a4b22d8fdf040c85b361eb49243399",
+      "binding_sha256": "0d5adac7e10da04c75a3644ef74eac024fe3a33da4f4325fb092009e63f2d238",
+      "normative_sha256": "cb4563cfef114cceadacce298605d846451b9c9e83053c0066772711242b4cd4"
+    },
+    {
+      "surface": "REST",
+      "profile": "full_advisory",
+      "effect_id": "receiver-9-83e73f",
+      "outer_effect_sha256": "9092a92b945ce0e2dbed4cfacc08be3866a4b22d8fdf040c85b361eb49243399",
+      "binding_sha256": "0d5adac7e10da04c75a3644ef74eac024fe3a33da4f4325fb092009e63f2d238",
+      "normative_sha256": "cb4563cfef114cceadacce298605d846451b9c9e83053c0066772711242b4cd4"
+    },
+    {
+      "surface": "MCP",
+      "profile": "full_advisory",
+      "effect_id": "receiver-9-83e73f",
+      "outer_effect_sha256": "9092a92b945ce0e2dbed4cfacc08be3866a4b22d8fdf040c85b361eb49243399",
+      "binding_sha256": "0d5adac7e10da04c75a3644ef74eac024fe3a33da4f4325fb092009e63f2d238",
+      "normative_sha256": "cb4563cfef114cceadacce298605d846451b9c9e83053c0066772711242b4cd4"
+    }
+  ],
+  "handoff": {
+    "effect_id": "receiver-9-83e73f",
+    "requested_effect_sha256": "316a83420fd604c137d174c1c75da75388eeef658db71126b684c86251af707e",
+    "commit_id": "CM-69be8790ad1ce8e91c2113416baa651d83515198eda7d3bb",
+    "positive_markers": 1,
+    "decision_before_commit": true
+  },
+  "connected": {
+    "revocation_observed_ms": 2282,
+    "receiver_code": "BUYER_CAPABILITY_REVOKED_IN_FEED",
+    "revoked_markers": 0,
+    "within_commit_window": true
+  },
+  "disconnected": {
+    "lease_s": 60,
+    "actual_elapsed_s": 70.25,
+    "expired_feed": "FEED_OLDER_THAN_OFFLINE_POLICY",
+    "offline_code": "BUYER_CHAIN_INVALID",
+    "reconnected_code": "BUYER_CHAIN_INVALID",
+    "caught_up_on_revocation": true,
+    "revoked_markers": 0
+  },
+  "closed": true,
+  "passed": true,
+  "finished_at": "2026-11-29T19:52:21.427Z"
+}

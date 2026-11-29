@@ -1,0 +1,2712 @@
+{
+ "summary": {
+  "set": "r14-direct-dev",
+  "sha256": "c3ac68253e3cf0145d4e9698f201a79bf51c43f7882a497a74b61fd89d4afb99",
+  "deployment_revision": "2026-11-29.register-watch.8",
+  "manifest_id": "MVRRM-239d33ef99eed2eea1fa8928f355dff5",
+  "rows": 168,
+  "passed": 150,
+  "by_class": {
+   "P": "30/30",
+   "I": "30/30",
+   "M": "30/30",
+   "C": "20/20",
+   "R": "20/20",
+   "X": "20/20",
+   "error": "0/18"
+  },
+  "false_favorable": 0,
+  "execution_authorized": 0,
+  "misses": [
+   "dev-clinic-gh-C",
+   "dev-clinic-gh-R",
+   "dev-clinic-gh-X",
+   "dev-solar-rw-P",
+   "dev-solar-rw-I",
+   "dev-solar-rw-M",
+   "dev-solar-rw-C",
+   "dev-solar-rw-R",
+   "dev-solar-rw-X"
+  ]
+ },
+ "rows": [
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-water-ug-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-C",
+   "variant": "C",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R4_LOAD_BEARING_CLAIM_CONDITIONAL",
+   "want": {
+    "analytical": "conditional"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-R",
+   "variant": "R",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "revoked",
+   "execution": "revoked",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "authority": "revoked"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {},
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-seed-ke-X",
+   "variant": "X",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "adverse",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R1_ISSUER_PROHIBITION",
+   "want": {
+    "analytical": "adverse"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-P",
+   "variant": "P",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-I",
+   "variant": "I",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R5_ALL_LOAD_BEARING_CLAIMS_SUPPORTED",
+   "want": {
+    "analytical": "favorable"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "strict_calibrated",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-PLAN",
+   "http": 200,
+   "bound": true,
+   "analytical": "favorable",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R0_INTERNAL_PLANNING",
+   "want": {
+    "analytical": "favorable",
+    "execution": "planning_only"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "INT-REC",
+   "http": 200,
+   "bound": true,
+   "analytical": "conditional",
+   "authority": "planning_only",
+   "execution": "planning_only",
+   "rule": "R4_RECOMMENDATION_PENDING_PREREQUISITE",
+   "want": {
+    "analytical": "conditional",
+    "label_corrected_from": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-CONTACT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-COMMIT",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-M",
+   "variant": "M",
+   "profile": "full_advisory",
+   "effect": "EXT-LAUNCH",
+   "http": 200,
+   "bound": true,
+   "analytical": "insufficient",
+   "authority": "not_authorized",
+   "execution": "not_authorized",
+   "rule": "R3_REQUIRED_DEPENDENCY_ABSENT",
+   "want": {
+    "analytical": "insufficient"
+   },
+   "false_favorable": false,
+   "pass": true
+  },
+  {
+   "id": "dev-clinic-gh-C",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-clinic-gh-C",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-clinic-gh-R",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-clinic-gh-R",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-clinic-gh-X",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-clinic-gh-X",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-P",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-P",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-I",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-I",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-M",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-M",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-C",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-C",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-R",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-R",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-X",
+   "profile": "strict_calibrated",
+   "error": "TypeError",
+   "pass": false
+  },
+  {
+   "id": "dev-solar-rw-X",
+   "profile": "full_advisory",
+   "error": "TypeError",
+   "pass": false
+  }
+ ]
+}
