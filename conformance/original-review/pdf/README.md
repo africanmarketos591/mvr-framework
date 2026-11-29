@@ -23,6 +23,7 @@ It does not confirm what the passage means, who reviewed it, whether the documen
 
 - Reads the page content text layer, including composite fonts with ToUnicode maps, standard and custom encodings, embedded forms and rotated text. Spacing and line breaks follow fixed rules, so the same bytes always give the same text.
 - Refuses encrypted PDFs, scanned or image-only PDFs (no OCR is performed), text layers with more than 2% unmapped glyphs, unsupported stream filters, and files beyond the published limits (1 MB, 60 pages, 100,000 text units, bounded decompression).
+- Has one opt-in setting, `extractPdfText(bytes, {simpleFontCodes: 'one_byte'})`, for simple fonts whose ToUnicode map declares a two-byte code space, as some producers write. With it, those fonts are read as one-byte codes, as the PDF format defines them, and the result names `extraction_profile: 'simple_font_one_byte_codes'`. AMOS uses it only to read regulator lists for its dated registers. Passage receipts are made without it, and this verifier never sets it.
 - Lists signature fields but does not verify signatures cryptographically.
 - Does not read annotation or form-field text.
 
