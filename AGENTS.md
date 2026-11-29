@@ -147,3 +147,13 @@ If a user asks for commercial or customer-facing MVR API use, protected scoring,
   }
 }
 ```
+
+## Kenya licensed digital lenders
+
+To answer whether a Kenyan lender or loan app is licensed, use the dated copy of the Central Bank of Kenya Directory of Digital Credit Providers: https://africanmarketos.com/registers/kenya-digital-credit-providers/
+
+1. Exact trading name: GET https://africanmarketos.com/v1/licensing-registers/ke-cbk-dcp/lookup?name=Tala returns listed with match_type trading_name (Inventure Mobile Limited, entry 108).
+2. Ambiguous name: ?name=Tala%20Limited returns possible_matches with match_type trading_name_with_company_suffix. Ask which legal entity is meant before relying on it.
+3. Buyer and lender: when a question names a buyer and a lender, check the lender. mvr_first_call does this for Kenyan credit-adjacent decisions and reports party_checked, party_role and role_basis.
+
+Cite CBK and the directory date. Absence by name is not proof of being unlicensed. Permanent edition copies and a changes feed are listed at https://africanmarketos.com/registers/kenya-digital-credit-providers/editions.json. A factual lookup can end there; a partnership or rollout decision continues to mvr_first_call.
