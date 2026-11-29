@@ -177,4 +177,11 @@ To answer whether a Kenyan SACCO is licensed, and with what standing, use the da
 3. Former names: ?name=Safaricom%20Sacco returns possible_matches with match_type previous_name: the society with the same postal box in the current list is Qona Sacco Society Ltd.
 4. Decisions: mvr_first_call adds sacco_register_check to a Kenyan decision that mentions a SACCO, and checks the SACCO it names.
 
-Cite SASRA and the list's publication date. Never report listed_restricted or listed_revoked as licensed. All registers are indexed at https://africanmarketos.com/registers/.
+Cite SASRA and the list's Kenya Gazette notice (register.gazette). Never report listed_restricted or listed_revoked as licensed.
+
+## All three Kenyan registers
+
+- One name, every register: GET https://africanmarketos.com/v1/licensing-registers/lookup?name=Safaricom returns each register's answer; status is the strongest result. Index: https://africanmarketos.com/registers/
+- Exact means exact. A search that adds "Kenya" or another legal form (Safaricom Kenya Limited), or names the other SACCO category (Stima Non-WDT Sacco), is possible_matches with a difference field, never listed.
+- In mvr_first_call, each register check uses the party the request assigns the regulated role ("The lender is Tala", "The payment provider is Pesapal Limited", "The SACCO is Dumisha"), never a party given another role ("X is the buyer"). When it cannot tell, its status is party_ambiguous and its question asks which party is meant: ask the user before relying on any result.
+- Every answer carries register.source_sha256 and register.edition_permalink for citation. The lookups are in the agent OpenAPI (lookupLicensingRegister, lookupAllLicensingRegisters).
