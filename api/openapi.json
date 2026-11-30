@@ -103023,6 +103023,14 @@
                             "type": "string",
                             "nullable": true
                           },
+                          "county_as_printed": {
+                            "type": "string",
+                            "description": "What the list prints in its county column when that is not a county name, for example a town."
+                          },
+                          "licence_notice": {
+                            "type": "object",
+                            "description": "A Kenya Gazette notice that licensed or authorised this society during the previous licence year, with its own effective_date."
+                          },
                           "match_type": {
                             "type": "string",
                             "enum": [
@@ -103160,7 +103168,77 @@
                     "results": {
                       "type": "array",
                       "items": {
-                        "type": "object"
+                        "type": "object",
+                        "required": [
+                          "register_id",
+                          "status",
+                          "edition_permalink"
+                        ],
+                        "properties": {
+                          "register_id": {
+                            "type": "string"
+                          },
+                          "regulator": {
+                            "type": "string"
+                          },
+                          "register": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string",
+                            "enum": [
+                              "listed",
+                              "listed_restricted",
+                              "listed_revoked",
+                              "possible_matches",
+                              "not_listed_by_this_name",
+                              "query_too_generic",
+                              "invalid_query",
+                              "register_unavailable"
+                            ]
+                          },
+                          "standing": {
+                            "type": "string"
+                          },
+                          "statement": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "top_match": {
+                            "type": "object",
+                            "nullable": true
+                          },
+                          "source_updated_on": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "source_url": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "source_sha256": {
+                            "type": "string",
+                            "nullable": true
+                          },
+                          "edition_permalink": {
+                            "type": "string",
+                            "nullable": true,
+                            "description": "The permanent copy of the edition this answer was read from."
+                          },
+                          "licence_year": {
+                            "type": "integer"
+                          },
+                          "gazette": {
+                            "type": "object",
+                            "nullable": true
+                          },
+                          "page": {
+                            "type": "string"
+                          },
+                          "lookup": {
+                            "type": "string"
+                          }
+                        }
                       }
                     },
                     "statement": {
@@ -127256,7 +127334,7 @@
     }
   },
   "response_meta": {
-    "deployment_revision": "2026-11-29.register-watch.8"
+    "deployment_revision": "2026-11-30.register-watch.9"
   },
   "response_contract_version": "2026-05-01.v1"
 }
