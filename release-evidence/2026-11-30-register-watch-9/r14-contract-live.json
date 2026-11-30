@@ -1,0 +1,50 @@
+{
+ "deployment_revision": "2026-11-30.register-watch.9",
+ "manifest_id": "MVRRM-765f064f55874248721a82ccd24d0f4f",
+ "passed": 6,
+ "total": 6,
+ "results": [
+  {
+   "name": "every response is bound to the released manifest",
+   "ok": true
+  },
+  {
+   "name": "licensed MCP chain preserves the exact effect digest at every step",
+   "ok": true,
+   "detail": {
+    "digest": "2c96f361d0a399588cb88dcf7ba8168222717a94113606308fb7345fe36a7988",
+    "steps": [
+     "mvr_entity_resolve",
+     "mvr_evidence_completeness"
+    ]
+   }
+  },
+  {
+   "name": "a changed or missing effect set fails closed",
+   "ok": true,
+   "detail": {
+    "changed": "WORKFLOW_CONTINUATION_MISMATCH",
+    "missing": "WORKFLOW_CONTINUATION_MISMATCH"
+   }
+  },
+  {
+   "name": "malformed first-call input has one coded envelope on REST and MCP",
+   "ok": true
+  },
+  {
+   "name": "signed applicability statement verifies offline against the pinned root",
+   "ok": true,
+   "detail": {
+    "statement_id": "AS-3157dbe49016032ca34ef208aa072529",
+    "expires_at": "2026-11-30T09:49:11.620Z"
+   }
+  },
+  {
+   "name": "a disposition write returns its id and complete receipt",
+   "ok": true,
+   "detail": {
+    "disposition_id": "IDP-fe85430a30ea7d82363f293b7057b1a4"
+   }
+  }
+ ]
+}

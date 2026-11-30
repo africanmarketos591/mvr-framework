@@ -87,3 +87,5 @@ The match-type meanings now follow the register. A SACCO answer explains `legal_
 - Kumbukumbu's own effective date, until a primary notice is retrieved.
 - Product references other than M-PESA. Each needs a company page that can be checked.
 - Independent recomputation of every PDF hash and row by an outside party, as the retest itself noted.
+
+Update, 30 November 2026: the outside reviewer's recomputation and Kumbukumbu's date (Kenya Gazette Notice 15383) are covered in [`kenya-registers-recomputation-response-2026-11-30.md`](kenya-registers-recomputation-response-2026-11-30.md).
