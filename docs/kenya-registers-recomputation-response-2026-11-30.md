@@ -50,10 +50,16 @@ The reviewer's plain request for `/registers/kenya-saccos/editions/2026-03-13.js
 
 **Now:**
 
-- Every register page, data file, edition file, change feed and lookup is served with `Cache-Control: public, no-cache` and a strong `ETag` taken from the SHA-256 of the body. A cache must ask again before it reuses a copy, and receives `304 Not Modified` only while its copy is current.
+- Every register page, data file, edition file, change feed and lookup is served with `Cache-Control: public, no-cache`, so no cache may reuse a copy without asking again.
+- The Worker sets a strong `ETag` from the SHA-256 of the body. In production, Cloudflare's edge passes it on for JSON files, feeds and lookups: as a weak validator (`W/"…"`) when it compresses the response, and as sent otherwise. A matching `If-None-Match`, in either form, receives `304 Not Modified` only while the copy is current.
+- The edge removes the `ETag` from HTML pages, so a page is fetched in full each time. The data files an agent cites keep their validator.
 - Edition files carry `rows_sha256`, the SHA-256 of the JSON text of `entries`, so a copy can be checked against the served one.
 - Edition files also carry `reading_revised_on` and `reading_revisions`, which date each change to how AMOS reads the file. The regulator's file and its `source_sha256` do not change.
-- The release's live check takes the `edition_permalink` each register's lookup returns and opens it exactly as given, with no query string. It then checks the metadata, `source_sha256`, `rows_sha256`, the `ETag`, a conditional request, and that a query string returns the same bytes.
+- The release's live check takes the `edition_permalink` each register's lookup returns and opens it exactly as given, with no query string. It then checks:
+  - the metadata, `source_sha256` and `rows_sha256`;
+  - that the `ETag` value is the SHA-256 of the body;
+  - a conditional request with the weak and with the strong form;
+  - that a query string returns the same bytes.
 
 ## 3. Counties
 
