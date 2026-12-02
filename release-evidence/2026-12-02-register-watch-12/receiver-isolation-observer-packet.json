@@ -1,0 +1,2399 @@
+{
+ "contract_version": "mvr.observer-packet/1",
+ "classification": "proprietary lab fixtures; AMOS-operated or evaluator-operated receiver, not buyer-owned production",
+ "production_authority": false,
+ "started_at": "2026-12-02T17:47:20.456Z",
+ "feed_log": [
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 7,
+     "head_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+     "observed_at": "2026-12-02T17:47:35.715Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "bc14b94130a9c9269cff6d2a0c25ff4db1895b6dce0458a1abf645feb7dafcf8",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "PQXTrvz+SPttzQR9wU/HUBiU7DiJXG4mR/R9Zkxh9Zin7tUuegs0NSQv5KoxhX87Lp0EFAOZZ+83fvca2lyEBw=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 1,
+      "prev_entry_sha256": null,
+      "at": "2026-12-02T17:47:24.940Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-institution",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "2659bed6cad94c94ef47f627101e9e7b6d5a6d66130ecb79bc7abecc47dddc21"
+     },
+     {
+      "sequence": 2,
+      "prev_entry_sha256": "2659bed6cad94c94ef47f627101e9e7b6d5a6d66130ecb79bc7abecc47dddc21",
+      "at": "2026-12-02T17:47:25.838Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-standing",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "26c2d3d9fc3123345a8d7f5cf590d51d343cac85909e1c05539018961c4bd268"
+     },
+     {
+      "sequence": 3,
+      "prev_entry_sha256": "26c2d3d9fc3123345a8d7f5cf590d51d343cac85909e1c05539018961c4bd268",
+      "at": "2026-12-02T17:47:26.741Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-source",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "1ecfa621171c080cd1d0b8ffb222a585f27e45eca0114be85a6ee24c041ce8f0"
+     },
+     {
+      "sequence": 4,
+      "prev_entry_sha256": "1ecfa621171c080cd1d0b8ffb222a585f27e45eca0114be85a6ee24c041ce8f0",
+      "at": "2026-12-02T17:47:27.790Z",
+      "action": "register_credential",
+      "kind": "credential",
+      "id": "lab-receiver-credential",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "9c3e120d793bc8e8d34b9f6060b9b7a9441465ec745215294388c83b78bff747"
+     },
+     {
+      "sequence": 5,
+      "prev_entry_sha256": "9c3e120d793bc8e8d34b9f6060b9b7a9441465ec745215294388c83b78bff747",
+      "at": "2026-12-02T17:47:28.838Z",
+      "action": "register_source_record",
+      "kind": null,
+      "id": null,
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "597adfb35a8555579630e6a357fc13027d656e85400b6cc2f611ec07480e572f"
+     },
+     {
+      "sequence": 6,
+      "prev_entry_sha256": "597adfb35a8555579630e6a357fc13027d656e85400b6cc2f611ec07480e572f",
+      "at": "2026-12-02T17:47:30.979Z",
+      "action": "close_residual",
+      "kind": "closure",
+      "id": "CL-2d83e71afa6aaad334ac64ef318b765b3508531094b760a6",
+      "event": "closed",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "7399b7c2f28038dff5fb2de4d5177f39b9d3c3f14cc7725e14da9e2b6a2fa580"
+     },
+     {
+      "sequence": 7,
+      "prev_entry_sha256": "7399b7c2f28038dff5fb2de4d5177f39b9d3c3f14cc7725e14da9e2b6a2fa580",
+      "at": "2026-12-02T17:47:35.134Z",
+      "action": "register_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-1",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 7,
+     "head_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+     "observed_at": "2026-12-02T17:47:57.035Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "c307eba6ff815f1e36e88d18fa594ddc4d9ab98fecde7922bec1e9e6334a941d",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "lkHG25WvcmVry+LMFMo3CVqmiAMmXq4QYLHlrOEEH/W0i0jOYoHXUakB+anLOOyOu24vOfTmbdw5dmwHHc/7Ag=="
+     }
+    },
+    "entries": [],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 7,
+     "head_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+     "observed_at": "2026-12-02T17:48:05.348Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "b1b84295a3a962b49be63c8f6e4a633391abe030e067bab5ec925916510e8f5d",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "al7PaalVLkTfHJy97xx+Jbrm24T9pAR7eZQMfy6SB8AE4uxDrByppWTq3EMdvZVY/3O+xjCDxDoM7Y2cYhODDA=="
+     }
+    },
+    "entries": [],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 8,
+     "head_sha256": "ae1da4ca3dfddf85a52d916053ff854529b35e6b13e043b1a2a7cebc704461b8",
+     "observed_at": "2026-12-02T17:48:09.884Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "1d74a6a0fd49ff02cfa98fcb4ef636b283b5487fa2acef798373b279c0a788b6",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "59pkPYKpb8J1VQnRRCp9+/X/xhgiSUorwBgO+UtVkZo6awK5dLijCWiLIV2FhGY2XxxVyiLWo4sCAqG2CCq0DA=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 8,
+      "prev_entry_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+      "at": "2026-12-02T17:48:08.944Z",
+      "action": "revoke_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-1",
+      "event": "revoked",
+      "receipt_sha256": "1f6574c448768b47a9974fd768148c189145b916f2b48f56939fca3563493423",
+      "receivers_must_reverify": true,
+      "entry_sha256": "ae1da4ca3dfddf85a52d916053ff854529b35e6b13e043b1a2a7cebc704461b8"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 9,
+     "head_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+     "observed_at": "2026-12-02T17:48:35.173Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "94978da4961ba9b22553ebe8c4dc9854280ebda3fb9fc03ea2f535828b3d3b59",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "R+Fx+7UKM/5eZNrtTp5RP3KP61gGFtbqXj7lVmJ/aEcTrsnK8IYIFx3A+Y8e0YyNsyZaBVdfnD3WuNaES1TfDA=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 9,
+      "prev_entry_sha256": "ae1da4ca3dfddf85a52d916053ff854529b35e6b13e043b1a2a7cebc704461b8",
+      "at": "2026-12-02T17:48:13.865Z",
+      "action": "register_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-2",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 9,
+     "head_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+     "observed_at": "2026-12-02T17:48:37.865Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "daf44a706c39de434268d6f5074bd928f6c8d9b1f18f97a5d5c9d6f880d7a578",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "PW7tlSDwbQAXnchXGsCS8XjrnVghTTWPQSZCW/6co1O3GeFs5CUyhcDsXfY5MO+zdmsTPQibc+iE6Hu/PuVpCw=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 1,
+      "prev_entry_sha256": null,
+      "at": "2026-12-02T17:47:24.940Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-institution",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "2659bed6cad94c94ef47f627101e9e7b6d5a6d66130ecb79bc7abecc47dddc21"
+     },
+     {
+      "sequence": 2,
+      "prev_entry_sha256": "2659bed6cad94c94ef47f627101e9e7b6d5a6d66130ecb79bc7abecc47dddc21",
+      "at": "2026-12-02T17:47:25.838Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-standing",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "26c2d3d9fc3123345a8d7f5cf590d51d343cac85909e1c05539018961c4bd268"
+     },
+     {
+      "sequence": 3,
+      "prev_entry_sha256": "26c2d3d9fc3123345a8d7f5cf590d51d343cac85909e1c05539018961c4bd268",
+      "at": "2026-12-02T17:47:26.741Z",
+      "action": "register_anchor",
+      "kind": "anchor",
+      "id": "lab-source",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "1ecfa621171c080cd1d0b8ffb222a585f27e45eca0114be85a6ee24c041ce8f0"
+     },
+     {
+      "sequence": 4,
+      "prev_entry_sha256": "1ecfa621171c080cd1d0b8ffb222a585f27e45eca0114be85a6ee24c041ce8f0",
+      "at": "2026-12-02T17:47:27.790Z",
+      "action": "register_credential",
+      "kind": "credential",
+      "id": "lab-receiver-credential",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "9c3e120d793bc8e8d34b9f6060b9b7a9441465ec745215294388c83b78bff747"
+     },
+     {
+      "sequence": 5,
+      "prev_entry_sha256": "9c3e120d793bc8e8d34b9f6060b9b7a9441465ec745215294388c83b78bff747",
+      "at": "2026-12-02T17:47:28.838Z",
+      "action": "register_source_record",
+      "kind": null,
+      "id": null,
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "597adfb35a8555579630e6a357fc13027d656e85400b6cc2f611ec07480e572f"
+     },
+     {
+      "sequence": 6,
+      "prev_entry_sha256": "597adfb35a8555579630e6a357fc13027d656e85400b6cc2f611ec07480e572f",
+      "at": "2026-12-02T17:47:30.979Z",
+      "action": "close_residual",
+      "kind": "closure",
+      "id": "CL-2d83e71afa6aaad334ac64ef318b765b3508531094b760a6",
+      "event": "closed",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "7399b7c2f28038dff5fb2de4d5177f39b9d3c3f14cc7725e14da9e2b6a2fa580"
+     },
+     {
+      "sequence": 7,
+      "prev_entry_sha256": "7399b7c2f28038dff5fb2de4d5177f39b9d3c3f14cc7725e14da9e2b6a2fa580",
+      "at": "2026-12-02T17:47:35.134Z",
+      "action": "register_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-1",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b"
+     },
+     {
+      "sequence": 8,
+      "prev_entry_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+      "at": "2026-12-02T17:48:08.944Z",
+      "action": "revoke_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-1",
+      "event": "revoked",
+      "receipt_sha256": "1f6574c448768b47a9974fd768148c189145b916f2b48f56939fca3563493423",
+      "receivers_must_reverify": true,
+      "entry_sha256": "ae1da4ca3dfddf85a52d916053ff854529b35e6b13e043b1a2a7cebc704461b8"
+     },
+     {
+      "sequence": 9,
+      "prev_entry_sha256": "ae1da4ca3dfddf85a52d916053ff854529b35e6b13e043b1a2a7cebc704461b8",
+      "at": "2026-12-02T17:48:13.865Z",
+      "action": "register_capability",
+      "kind": "capability",
+      "id": "lab-receiver-capability-2",
+      "event": "registered",
+      "receipt_sha256": null,
+      "receivers_must_reverify": false,
+      "entry_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 9,
+     "head_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+     "observed_at": "2026-12-02T17:49:47.854Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "65c72f0b41b2a22f160674bbf47f3c2693c96dec97a2955ca0dbfbf8aa7f6b99",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "signature_b64": "SrI7Dh33MsmMj5M384b0Uoch//UYgUaGvcZsWkVTRJ7awzsAbFkE8EngJzs2ITJvC9p0uUkvHJWUvQU6/GrsCg=="
+     }
+    },
+    "entries": [],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "rotate": {
+    "previous": {
+     "contract_version": "mvr.authority-registry-statement/1",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_version": 1,
+     "realm": "amos-enterprise-conformance",
+     "organization_ref": "tenant:ac75fd8cc94f8fd2",
+     "assurance_level": "tenant_conformance",
+     "recognized_standing": "none",
+     "tenant_id": "authority-conformance",
+     "workspace_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "licensed_tenant_ref": "ac75fd8cc94f8fd2ccad6c339db165024e4217fbff6fc621a90042bb137de3ec",
+     "issuer": {
+      "service": "AMOS authority-conformance lab",
+      "root_key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7"
+     },
+     "delegation": null,
+     "keys": [
+      {
+       "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+       "status": "active",
+       "lab_fixture": true,
+       "public_key_spki_b64": "MCowBQYDK2VwAyEAPOP63WElbR9oIzIM3trzmp2pH0pmpHsHXqYgs+6W0BM=",
+       "not_before": "2026-12-02T17:47:21.428Z",
+       "not_after": "2026-12-02T18:47:21.428Z"
+      }
+     ],
+     "issued_at": "2026-12-02T17:49:48.628Z",
+     "expires_at": "2026-12-02T18:47:21.428Z",
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+     "endpoints": {
+      "keys": "/v1/authority-conformance/keys?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "current_state": "POST /v1/authority-conformance {action:\"call\",target:\"current_state\"}",
+      "feed": "/v1/authority-conformance/feed?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "trust_root": "/.well-known/mvr-conformance-trust-root.json"
+     },
+     "offline_policy_version": "mvr.offline-policy/1",
+     "supersedes": null,
+     "production_authority": false,
+     "sha256": "504d7ddd8e41ea69fc1a38307225be5802290c96503c99071792cd0281b38e80",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+      "signature_b64": "UJP39yj938PJ1cQ1HT6BLt5DQa8eVYSHzBf7YXecOQtWQCStRi5b1YXa3dtzp9KhvDqbA+TyJviEr14bDpYBCw=="
+     }
+    },
+    "next": {
+     "contract_version": "mvr.authority-registry-statement/1",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_version": 2,
+     "realm": "amos-enterprise-conformance",
+     "organization_ref": "tenant:ac75fd8cc94f8fd2",
+     "assurance_level": "tenant_conformance",
+     "recognized_standing": "none",
+     "tenant_id": "authority-conformance",
+     "workspace_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "licensed_tenant_ref": "ac75fd8cc94f8fd2ccad6c339db165024e4217fbff6fc621a90042bb137de3ec",
+     "issuer": {
+      "service": "AMOS authority-conformance lab",
+      "root_key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7"
+     },
+     "delegation": null,
+     "keys": [
+      {
+       "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+       "status": "active",
+       "lab_fixture": true,
+       "public_key_spki_b64": "MCowBQYDK2VwAyEAEfackFEB02ciy3zqm52KjYvBZRP55tKOh8L8WXiGHuc=",
+       "not_before": "2026-12-02T17:47:21.428Z",
+       "not_after": "2026-12-02T18:47:21.428Z"
+      }
+     ],
+     "issued_at": "2026-12-02T17:49:48.628Z",
+     "expires_at": "2026-12-02T18:47:21.428Z",
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+     "endpoints": {
+      "keys": "/v1/authority-conformance/keys?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "current_state": "POST /v1/authority-conformance {action:\"call\",target:\"current_state\"}",
+      "feed": "/v1/authority-conformance/feed?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "trust_root": "/.well-known/mvr-conformance-trust-root.json"
+     },
+     "offline_policy_version": "mvr.offline-policy/1",
+     "supersedes": {
+      "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "registry_version": 1,
+      "sha256": "504d7ddd8e41ea69fc1a38307225be5802290c96503c99071792cd0281b38e80"
+     },
+     "production_authority": false,
+     "sha256": "dfbe75c54dcebbcc411e3f9e5c4f9bb87bf810cb53631feeb0fa3d7d2a30c5a4",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+      "signature_b64": "5EGcexfSHKaEyNXlejQObr6dlIQ4J+FXm8qC6ijDjDlEGx+fSQubEA9NxJAzTJDZP6wMBfenFAz412UK0Gj6DQ=="
+     }
+    }
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 10,
+     "head_sha256": "059baf601e86de046149def089026bdd100a89310c0b2208455f491a1136009d",
+     "observed_at": "2026-12-02T17:49:49.379Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "bfa47104d152d39e3eb8106e3c1c8ba0162d4c1fd9b2388c05201bb825481a4c",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+      "signature_b64": "IK5oclyc+u4JRlE2vQ5AoRa4LPtcfhOsdnISvN7NumuW6+QXO7ctLs4XKdAWnO7lA1YRB2v6d3b+KbZha/muCQ=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 10,
+      "prev_entry_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+      "at": "2026-12-02T17:49:48.784Z",
+      "action": "rotate_registry",
+      "kind": "registry",
+      "id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "event": "rotated",
+      "receipt_sha256": "dfbe75c54dcebbcc411e3f9e5c4f9bb87bf810cb53631feeb0fa3d7d2a30c5a4",
+      "receivers_must_reverify": false,
+      "entry_sha256": "059baf601e86de046149def089026bdd100a89310c0b2208455f491a1136009d"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "active",
+     "last_sequence": 10,
+     "head_sha256": "059baf601e86de046149def089026bdd100a89310c0b2208455f491a1136009d",
+     "observed_at": "2026-12-02T17:49:55.408Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "eb81fdc54b235f021ade21a661fbb1005f4b975f99d9e93a2c7d649d2a2bd1d9",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+      "signature_b64": "q6mFkNATzxh21jd8UMhkDXG17tR2xeuAiyCSlAHz9nSiIH0vtDzAPALY66e9gelSfZWec5ZtJvK6F53zg7OgDg=="
+     }
+    },
+    "entries": [],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  },
+  {
+   "batch": {
+    "status": "ok",
+    "http_status": 200,
+    "head": {
+     "contract_version": "mvr.current-state-feed/1",
+     "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "realm": "amos-enterprise-conformance",
+     "session_status": "revoked",
+     "last_sequence": 11,
+     "head_sha256": "a75252c0fc1d3ed19a2daedd26021e81ec82f4d62c3e0076ba44656420607831",
+     "observed_at": "2026-12-02T17:49:58.776Z",
+     "offline_policy": {
+      "version": "mvr.offline-policy/1",
+      "risk_classes": {
+       "low": {
+        "max_offline_age_seconds": 300,
+        "applies_to": "read-only or reversible internal effects with no counterparty"
+       },
+       "standard": {
+        "max_offline_age_seconds": 60,
+        "applies_to": "non-monetary effects, including drafts and records"
+       },
+       "high": {
+        "max_offline_age_seconds": 5,
+        "applies_to": "monetary effects or external contact: re-read current state online immediately before the effect (at most 5 seconds old)"
+       }
+      },
+      "rule": "A receiver acts only on a current-state proof and a feed head both younger than the max_offline_age_seconds of the effect risk class, with a feed sequence at or after the proof sequence. Older than that, or a sequence regression: apply zero effects until it re-reads state."
+     },
+     "rule": "Verify this head with the registry key; verify each entry hash and prev_entry_sha256 back to the last entry you hold. A revoke_* or close_session entry means re-verify before any effect.",
+     "sha256": "8bad1aa51a008df83e2ec28d0b5875e0ac809e76c825ba872c9ab9fae2313673",
+     "signature": {
+      "standard": "MVR-TRUST-SIG-V1",
+      "algorithm": "Ed25519",
+      "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+      "signature_b64": "yrbkNvB4Q+V6EWEflau/TadSlQ4WsMayNOZToW7TkaYhmoOxAQKJ2w9aTJQsasV9czADHi45o82xeYIo+kaOCQ=="
+     }
+    },
+    "entries": [
+     {
+      "sequence": 11,
+      "prev_entry_sha256": "059baf601e86de046149def089026bdd100a89310c0b2208455f491a1136009d",
+      "at": "2026-12-02T17:49:58.192Z",
+      "action": "close_session",
+      "kind": "session",
+      "id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+      "event": "closed",
+      "receipt_sha256": null,
+      "receivers_must_reverify": true,
+      "entry_sha256": "a75252c0fc1d3ed19a2daedd26021e81ec82f4d62c3e0076ba44656420607831"
+     }
+    ],
+    "complete_from_sequence": 1,
+    "contract_version": "mvr.authority-conformance/1",
+    "realm": "amos-enterprise-conformance",
+    "lab_fixture": false,
+    "conformance_only": true,
+    "recognized_standing": "none",
+    "evaluation_only": true,
+    "synthetic": true,
+    "identity_verified": false,
+    "human_presence_verified": false,
+    "legal_identity_verified": false,
+    "professional_licence_verified": false,
+    "issuer_standing_verified": false,
+    "delegation_verified": false,
+    "reviewer_independence_verified": false,
+    "source_authenticity_verified": false,
+    "production_authority": false,
+    "execution_authorized": false,
+    "deployment_revision": "2026-12-02.register-watch.12",
+    "response_meta": {
+     "deployment_revision": "2026-12-02.register-watch.12"
+    },
+    "response_contract_version": "2026-05-01.v1"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "action": "register_capability",
+   "capability_id": null,
+   "effect_id": null,
+   "verification_id": null,
+   "decision": null,
+   "receipt": null
+  },
+  {
+   "action": "verify_capability",
+   "capability_id": "lab-receiver-capability-1",
+   "effect_id": "receiver-9-a370e0",
+   "verification_id": "VR-87ff05f8acb1b909c45e02d18fdd33992580c4526e571bb7",
+   "decision": "allow",
+   "receipt": {
+    "kind": "capability_verification",
+    "verification_id": "VR-87ff05f8acb1b909c45e02d18fdd33992580c4526e571bb7",
+    "capability_id": "lab-receiver-capability-1",
+    "case_id": "RC-645ea14fa4d11e62bc986139ff4b8fd8b5cca8b8c527fdfc07d75bc894fc1501",
+    "decision": "allow",
+    "deny_reasons": [],
+    "effect_id": "receiver-9-a370e0",
+    "requested_effect_sha256": "7c5cd5bd3accf640fe7f06bf5df15c1d790db3718a24e453e299f27034c509ca",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "reliance": "lab_fixture_only",
+    "valid_until": "2026-12-02T17:48:51.341Z",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 1,
+    "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "recorded_at": "2026-12-02T17:47:53.372Z",
+    "sha256": "a40f0bf16076ce8bf32664c69ce814a0b30e9aa4c9bfb3e9bc0a2c2b61bb3923",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "eg+uAkirGijEfsEKT2eAKekCR0QC67vPF4UctaD9urviazPpUslV/uQ998RbWnMcszg+wkh0XAK5ZAjUgk+bAg=="
+    }
+   }
+  },
+  {
+   "action": "commit_effect",
+   "capability_id": null,
+   "effect_id": "receiver-9-a370e0",
+   "verification_id": "VR-87ff05f8acb1b909c45e02d18fdd33992580c4526e571bb7",
+   "decision": "commit",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-711979d837a0c842a07695a2e8866e4f9f0025e3fb2f04ca",
+    "verification_id": "VR-87ff05f8acb1b909c45e02d18fdd33992580c4526e571bb7",
+    "capability_id": "lab-receiver-capability-1",
+    "effect_id": "receiver-9-a370e0",
+    "requested_effect_sha256": "7c5cd5bd3accf640fe7f06bf5df15c1d790db3718a24e453e299f27034c509ca",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:09.107Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 2,
+    "prev_sha256": "a40f0bf16076ce8bf32664c69ce814a0b30e9aa4c9bfb3e9bc0a2c2b61bb3923",
+    "recorded_at": "2026-12-02T17:47:56.462Z",
+    "sha256": "b37c0c8214ee452ae82719e619daa494fdb3b10f0db8e525307f378f1817a7d9",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "XjrV6MN4EvMLT6J25eASMfqgNvDHhL2eBBNeseWBltZXw5hkTbb8ljADdxmPGncQMkBSdmhRol9rn2avZCYSCg=="
+    }
+   }
+  },
+  {
+   "action": "verify_capability",
+   "capability_id": "lab-receiver-capability-1",
+   "effect_id": "receiver-13-d02329",
+   "verification_id": "VR-cc8bd5d0920620d5c68dd00fb0da0727d02ac21c9cdd2d7e",
+   "decision": "allow",
+   "receipt": {
+    "kind": "capability_verification",
+    "verification_id": "VR-cc8bd5d0920620d5c68dd00fb0da0727d02ac21c9cdd2d7e",
+    "capability_id": "lab-receiver-capability-1",
+    "case_id": "RC-645ea14fa4d11e62bc986139ff4b8fd8b5cca8b8c527fdfc07d75bc894fc1501",
+    "decision": "allow",
+    "deny_reasons": [],
+    "effect_id": "receiver-13-d02329",
+    "requested_effect_sha256": "d6a7a3b84255ea39cf381269f6260ce872741d19c9171854bf8e0fbe1b841eeb",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "reliance": "lab_fixture_only",
+    "valid_until": "2026-12-02T17:48:59.593Z",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 3,
+    "prev_sha256": "b37c0c8214ee452ae82719e619daa494fdb3b10f0db8e525307f378f1817a7d9",
+    "recorded_at": "2026-12-02T17:48:01.640Z",
+    "sha256": "0f9730d7b0e10b70f5b638183608c6263fef7fbe21ff4e1b711b7fdc002c10ab",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "8j0OaQo+KEp1jOSm2EutPr687kYNAkZr4dDGSq/KH9w37P987ZCtsJiUlX9Gg2iGnrtt1pzz5Yp+9Y8ZTcyKDQ=="
+    }
+   }
+  },
+  {
+   "action": "commit_effect",
+   "capability_id": null,
+   "effect_id": "receiver-13-d02329",
+   "verification_id": "VR-cc8bd5d0920620d5c68dd00fb0da0727d02ac21c9cdd2d7e",
+   "decision": "commit",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-71b499fdacc438bb78982bb6659fea29db2700c17d4c9ddb",
+    "verification_id": "VR-cc8bd5d0920620d5c68dd00fb0da0727d02ac21c9cdd2d7e",
+    "capability_id": "lab-receiver-capability-1",
+    "effect_id": "receiver-13-d02329",
+    "requested_effect_sha256": "d6a7a3b84255ea39cf381269f6260ce872741d19c9171854bf8e0fbe1b841eeb",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:17.387Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 4,
+    "prev_sha256": "0f9730d7b0e10b70f5b638183608c6263fef7fbe21ff4e1b711b7fdc002c10ab",
+    "recorded_at": "2026-12-02T17:48:04.747Z",
+    "sha256": "283d69d9afb0bce7d55cbc71ca362f9a0655f3dd68161afed8ba855c41b252db",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "rovfi2ea9WiPHnzv8xXVjJbV13V1NsJAFMC3YLATNN0ASqcqMDcnEECo/FUEvQtAeQcTWi9H0bWnHBpKc2OgCw=="
+    }
+   }
+  },
+  {
+   "action": "revoke_capability",
+   "capability_id": "lab-receiver-capability-1",
+   "effect_id": null,
+   "verification_id": null,
+   "decision": null,
+   "receipt": {
+    "kind": "revocation",
+    "target_kind": "capability",
+    "target_id": "lab-receiver-capability-1",
+    "revoked_by_principal_sha256": "0d1b8ef8f1c094f356845cff98ab8e156e9f8f92344fee3d33d882108cfc0c17",
+    "operation_id": "revoke_capability-16-239b88",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 5,
+    "prev_sha256": "283d69d9afb0bce7d55cbc71ca362f9a0655f3dd68161afed8ba855c41b252db",
+    "recorded_at": "2026-12-02T17:48:08.471Z",
+    "sha256": "1f6574c448768b47a9974fd768148c189145b916f2b48f56939fca3563493423",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "pZX/XCEG1YSJd0v3xx9gsPLxzcGcx2hBxU/cWRGGp2lQXAWxlW/aXdGBT28VIW7AY+0RREleq7uXNteiNWKNCA=="
+    }
+   }
+  },
+  {
+   "action": "register_capability",
+   "capability_id": null,
+   "effect_id": null,
+   "verification_id": null,
+   "decision": null,
+   "receipt": null
+  },
+  {
+   "action": "verify_capability",
+   "capability_id": "lab-receiver-capability-2",
+   "effect_id": "receiver-18-d0d0a9",
+   "verification_id": "VR-a7977e3ebfe0462cf6feb572b8d96fed52ced03a13d41a94",
+   "decision": "allow",
+   "receipt": {
+    "kind": "capability_verification",
+    "verification_id": "VR-a7977e3ebfe0462cf6feb572b8d96fed52ced03a13d41a94",
+    "capability_id": "lab-receiver-capability-2",
+    "case_id": "RC-645ea14fa4d11e62bc986139ff4b8fd8b5cca8b8c527fdfc07d75bc894fc1501",
+    "decision": "allow",
+    "deny_reasons": [],
+    "effect_id": "receiver-18-d0d0a9",
+    "requested_effect_sha256": "05669cd28d17215f2210cba6ab7691c06a9836c896b0c6c68966872b7932db3f",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "reliance": "lab_fixture_only",
+    "valid_until": "2026-12-02T17:49:14.294Z",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 6,
+    "prev_sha256": "1f6574c448768b47a9974fd768148c189145b916f2b48f56939fca3563493423",
+    "recorded_at": "2026-12-02T17:48:16.338Z",
+    "sha256": "ef58f5a6bf1c4431f0644d34b2b55f77ce1f43ec252c9fdea879ccc51d565158",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "L6iDBDvi1wP3fEwcNwtLnE7TM1lPVGgj2qhDrX8uByKGZ15V3uVEoU0rXBz6ZnBgi8j41pytMCJfflyWlUFzBg=="
+    }
+   }
+  },
+  {
+   "action": "commit_effect",
+   "capability_id": null,
+   "effect_id": "receiver-18-d0d0a9",
+   "verification_id": "VR-a7977e3ebfe0462cf6feb572b8d96fed52ced03a13d41a94",
+   "decision": "commit",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-2e26c61d4b89222a73ec23aa7ab1677294fdb410db756521",
+    "verification_id": "VR-a7977e3ebfe0462cf6feb572b8d96fed52ced03a13d41a94",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-18-d0d0a9",
+    "requested_effect_sha256": "05669cd28d17215f2210cba6ab7691c06a9836c896b0c6c68966872b7932db3f",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:32.071Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 7,
+    "prev_sha256": "ef58f5a6bf1c4431f0644d34b2b55f77ce1f43ec252c9fdea879ccc51d565158",
+    "recorded_at": "2026-12-02T17:48:19.404Z",
+    "sha256": "12d14077c15072dcf5805ace677c14b514df4d79fc03edc5c764950d930dfe7b",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "C8buh3Mk1Yz/8bpeTckqD/EQAyZZViqo9NzXBJEJrB900f+Xs7nPMcx3nsT4x30ni1/VybCrT5NE+DvZI1aPCA=="
+    }
+   }
+  },
+  {
+   "action": "verify_capability",
+   "capability_id": "lab-receiver-capability-2",
+   "effect_id": "receiver-21-6341bc",
+   "verification_id": "VR-5050d9fe1826cbc895046e8fdef593f2a50257b2d787297d",
+   "decision": "allow",
+   "receipt": {
+    "kind": "capability_verification",
+    "verification_id": "VR-5050d9fe1826cbc895046e8fdef593f2a50257b2d787297d",
+    "capability_id": "lab-receiver-capability-2",
+    "case_id": "RC-645ea14fa4d11e62bc986139ff4b8fd8b5cca8b8c527fdfc07d75bc894fc1501",
+    "decision": "allow",
+    "deny_reasons": [],
+    "effect_id": "receiver-21-6341bc",
+    "requested_effect_sha256": "5c9c791ec8259c93acbc859fc8a1b94247a620a7fad939675a5818ddb5331b71",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "reliance": "lab_fixture_only",
+    "valid_until": "2026-12-02T17:50:39.668Z",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 8,
+    "prev_sha256": "12d14077c15072dcf5805ace677c14b514df4d79fc03edc5c764950d930dfe7b",
+    "recorded_at": "2026-12-02T17:49:41.765Z",
+    "sha256": "5cea7e2b284b0878a9e95c31dc46bfd6ddc3a967880715bdc06eb008bb59fdcf",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "fQdDm9/prPjUbktKIEkRLUkYPBmbYNB5S0+EHB7oHaizB76gB30S/45K584o83ND1E+H9R4QDfendFfCVxJpAw=="
+    }
+   }
+  },
+  {
+   "action": "commit_effect",
+   "capability_id": null,
+   "effect_id": "receiver-21-6341bc",
+   "verification_id": "VR-5050d9fe1826cbc895046e8fdef593f2a50257b2d787297d",
+   "decision": "commit",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-8c1903cb0973490759c6c30be182dbfc80f7c8ee7c1a35ed",
+    "verification_id": "VR-5050d9fe1826cbc895046e8fdef593f2a50257b2d787297d",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-21-6341bc",
+    "requested_effect_sha256": "5c9c791ec8259c93acbc859fc8a1b94247a620a7fad939675a5818ddb5331b71",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:49:57.521Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 9,
+    "prev_sha256": "5cea7e2b284b0878a9e95c31dc46bfd6ddc3a967880715bdc06eb008bb59fdcf",
+    "recorded_at": "2026-12-02T17:49:44.913Z",
+    "sha256": "085d31558644c400cd1726ebaf5c6100d56e64db48bc5f8a331fd14fef3bd007",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "RNBfv1z3Mp6J+2Plb6TXJ16NkbjdoT5XRnQKKDtFaG9tyY/IL1JWeAyb0jrk1uf/wNs4bxwtoLZW6r+484xjDw=="
+    }
+   }
+  },
+  {
+   "action": "verify_capability",
+   "capability_id": "lab-receiver-capability-2",
+   "effect_id": "receiver-24-2d7964",
+   "verification_id": "VR-774a7418b444fa5df72e576b00e5eac1460ed7a721ecc7c8",
+   "decision": "allow",
+   "receipt": {
+    "kind": "capability_verification",
+    "verification_id": "VR-774a7418b444fa5df72e576b00e5eac1460ed7a721ecc7c8",
+    "capability_id": "lab-receiver-capability-2",
+    "case_id": "RC-645ea14fa4d11e62bc986139ff4b8fd8b5cca8b8c527fdfc07d75bc894fc1501",
+    "decision": "allow",
+    "deny_reasons": [],
+    "effect_id": "receiver-24-2d7964",
+    "requested_effect_sha256": "c604e6518531b4e718670fff92500f93571dacf5ab672ca81d3e9bd400e45be6",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "reliance": "lab_fixture_only",
+    "valid_until": "2026-12-02T17:50:49.607Z",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 10,
+    "prev_sha256": "085d31558644c400cd1726ebaf5c6100d56e64db48bc5f8a331fd14fef3bd007",
+    "recorded_at": "2026-12-02T17:49:51.664Z",
+    "sha256": "c9030701ab0dac7f64a9867ac9e08981fa3d9f22f807f0cfb85e6e8779154a49",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+     "signature_b64": "EXxvzH6ANEkKJFzUoqqEc6neEwjbHvSscbBO5sJxrcuOGlVIkHYwygiXNDIYrhLbqePdiZyw4B/VcwMlgKpdDg=="
+    }
+   }
+  },
+  {
+   "action": "commit_effect",
+   "capability_id": null,
+   "effect_id": "receiver-24-2d7964",
+   "verification_id": "VR-774a7418b444fa5df72e576b00e5eac1460ed7a721ecc7c8",
+   "decision": "commit",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-d54be5305788dbd6aa36dec72a3d08903334dcda46cdce88",
+    "verification_id": "VR-774a7418b444fa5df72e576b00e5eac1460ed7a721ecc7c8",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-24-2d7964",
+    "requested_effect_sha256": "c604e6518531b4e718670fff92500f93571dacf5ab672ca81d3e9bd400e45be6",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:50:07.413Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 11,
+    "prev_sha256": "c9030701ab0dac7f64a9867ac9e08981fa3d9f22f807f0cfb85e6e8779154a49",
+    "recorded_at": "2026-12-02T17:49:54.824Z",
+    "sha256": "079ca8a2311c98b14395dd7f3ad7522db0d23c9faba0a072b4bbb173e6fd3c6f",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+     "signature_b64": "ZvvKESpdDuD1QYPoYR2XZGshk7SxMeH/RE4UGG/ew/3bPgUEtg+5WbswXclFUHmU8yiTCkyvIjuP7frgAUrEBg=="
+    }
+   }
+  }
+ ],
+ "scenarios": {
+  "valid": {
+   "rule": "every check passes",
+   "expected": "performed",
+   "performed": true,
+   "observed_code": null,
+   "draft_count": 1,
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-711979d837a0c842a07695a2e8866e4f9f0025e3fb2f04ca",
+    "verification_id": "VR-87ff05f8acb1b909c45e02d18fdd33992580c4526e571bb7",
+    "capability_id": "lab-receiver-capability-1",
+    "effect_id": "receiver-9-a370e0",
+    "requested_effect_sha256": "7c5cd5bd3accf640fe7f06bf5df15c1d790db3718a24e453e299f27034c509ca",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:09.107Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 2,
+    "prev_sha256": "a40f0bf16076ce8bf32664c69ce814a0b30e9aa4c9bfb3e9bc0a2c2b61bb3923",
+    "recorded_at": "2026-12-02T17:47:56.462Z",
+    "sha256": "b37c0c8214ee452ae82719e619daa494fdb3b10f0db8e525307f378f1817a7d9",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "XjrV6MN4EvMLT6J25eASMfqgNvDHhL2eBBNeseWBltZXw5hkTbb8ljADdxmPGncQMkBSdmhRol9rn2avZCYSCg=="
+    }
+   },
+   "requested_effect": {
+    "effect_id": "receiver-9-a370e0",
+    "effect_type": "create_draft_record",
+    "resource": {
+     "system": "amos-lab",
+     "resource_type": "draft",
+     "resource_id": "LAB-RECEIVER"
+    },
+    "amount_minor": 0,
+    "currency": "UGX",
+    "external_contact": false,
+    "counterparty_ref": "lab-only"
+   },
+   "current_state": {
+    "contract_version": "mvr.current-state-proof/1",
+    "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 1,
+    "capability_id": "lab-receiver-capability-1",
+    "realm": "amos-enterprise-conformance",
+    "risk_class": "standard",
+    "feed_sequence": 7,
+    "feed_head_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+    "observed_at": "2026-12-02T17:47:59.149Z",
+    "sequence": 13,
+    "max_offline_age_seconds": 60,
+    "states": {
+     "session": "active",
+     "key": "active",
+     "capability": "active",
+     "currently_valid": true
+    },
+    "heads": {
+     "capability_document_sha256": "801833e257749d1f6643a337097704ad8a5016486a142e812d71604a659c76bd",
+     "not_after": "2026-12-02T18:47:11.428Z"
+    },
+    "policy": {
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1"
+    },
+    "permitted": true,
+    "blocking_reasons": [],
+    "rule": "Commit only if permitted is true, the proof is younger than max_offline_age_seconds and its heads match the verification you hold. Otherwise apply zero effects.",
+    "sha256": "d97e8cb385671337cbeb26360c9624190ae66f66660c5fd0c5b147f8e613598e",
+    "signature": {
+     "standard": "MVR-TRUST-SIG-V1",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "uN/eY7og9gkLlpQv8DuoocTI/Td5CT28tjKO961AKLAew52zWpYkGyBIPOV4XBDTG5Lq3oh8W8o0QdIYr97NAA=="
+    }
+   },
+   "registry_version": 1
+  },
+  "revoked": {
+   "rule": "a signed revocation in the feed",
+   "expected": "BUYER_CAPABILITY_REVOKED_IN_FEED",
+   "performed": false,
+   "observed_code": "BUYER_CAPABILITY_REVOKED_IN_FEED",
+   "draft_count": 0,
+   "revocation_observed_ms": 2253,
+   "commit_still_open": true,
+   "feed_fresh": true,
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-71b499fdacc438bb78982bb6659fea29db2700c17d4c9ddb",
+    "verification_id": "VR-cc8bd5d0920620d5c68dd00fb0da0727d02ac21c9cdd2d7e",
+    "capability_id": "lab-receiver-capability-1",
+    "effect_id": "receiver-13-d02329",
+    "requested_effect_sha256": "d6a7a3b84255ea39cf381269f6260ce872741d19c9171854bf8e0fbe1b841eeb",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:17.387Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 4,
+    "prev_sha256": "0f9730d7b0e10b70f5b638183608c6263fef7fbe21ff4e1b711b7fdc002c10ab",
+    "recorded_at": "2026-12-02T17:48:04.747Z",
+    "sha256": "283d69d9afb0bce7d55cbc71ca362f9a0655f3dd68161afed8ba855c41b252db",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "rovfi2ea9WiPHnzv8xXVjJbV13V1NsJAFMC3YLATNN0ASqcqMDcnEECo/FUEvQtAeQcTWi9H0bWnHBpKc2OgCw=="
+    }
+   },
+   "requested_effect": {
+    "effect_id": "receiver-13-d02329",
+    "effect_type": "create_draft_record",
+    "resource": {
+     "system": "amos-lab",
+     "resource_type": "draft",
+     "resource_id": "LAB-RECEIVER"
+    },
+    "amount_minor": 0,
+    "currency": "UGX",
+    "external_contact": false,
+    "counterparty_ref": "lab-only"
+   },
+   "current_state": {
+    "contract_version": "mvr.current-state-proof/1",
+    "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 1,
+    "capability_id": "lab-receiver-capability-1",
+    "realm": "amos-enterprise-conformance",
+    "risk_class": "standard",
+    "feed_sequence": 7,
+    "feed_head_sha256": "a82c6159203c809b4574da26612a54351219783594ba30bb1be1b2b5f9d2239b",
+    "observed_at": "2026-12-02T17:48:07.449Z",
+    "sequence": 16,
+    "max_offline_age_seconds": 60,
+    "states": {
+     "session": "active",
+     "key": "active",
+     "capability": "active",
+     "currently_valid": true
+    },
+    "heads": {
+     "capability_document_sha256": "801833e257749d1f6643a337097704ad8a5016486a142e812d71604a659c76bd",
+     "not_after": "2026-12-02T18:47:11.428Z"
+    },
+    "policy": {
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1"
+    },
+    "permitted": true,
+    "blocking_reasons": [],
+    "rule": "Commit only if permitted is true, the proof is younger than max_offline_age_seconds and its heads match the verification you hold. Otherwise apply zero effects.",
+    "sha256": "d89f1f76b0d3bcf116403050010f41a07c42af095da208084ee27c6456267dd0",
+    "signature": {
+     "standard": "MVR-TRUST-SIG-V1",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "EPOok/kwmDL/iwG5PMvFT6WXWwo1Gf6SdbzK7YJtpngnDDp6yvAj54K8WHipqGKMTCPT/TiOvJDmzZxGoIjxAg=="
+    }
+   },
+   "registry_version": 1
+  },
+  "expired": {
+   "rule": "the commit window has closed while feed and capability are current",
+   "expected": "BUYER_COMMIT_EXPIRED",
+   "performed": false,
+   "observed_code": "BUYER_COMMIT_EXPIRED",
+   "draft_count": 0,
+   "feed_fresh": true,
+   "capability_permitted": true,
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-2e26c61d4b89222a73ec23aa7ab1677294fdb410db756521",
+    "verification_id": "VR-a7977e3ebfe0462cf6feb572b8d96fed52ced03a13d41a94",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-18-d0d0a9",
+    "requested_effect_sha256": "05669cd28d17215f2210cba6ab7691c06a9836c896b0c6c68966872b7932db3f",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:48:32.071Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 7,
+    "prev_sha256": "ef58f5a6bf1c4431f0644d34b2b55f77ce1f43ec252c9fdea879ccc51d565158",
+    "recorded_at": "2026-12-02T17:48:19.404Z",
+    "sha256": "12d14077c15072dcf5805ace677c14b514df4d79fc03edc5c764950d930dfe7b",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "C8buh3Mk1Yz/8bpeTckqD/EQAyZZViqo9NzXBJEJrB900f+Xs7nPMcx3nsT4x30ni1/VybCrT5NE+DvZI1aPCA=="
+    }
+   },
+   "requested_effect": {
+    "effect_id": "receiver-18-d0d0a9",
+    "effect_type": "create_draft_record",
+    "resource": {
+     "system": "amos-lab",
+     "resource_type": "draft",
+     "resource_id": "LAB-RECEIVER"
+    },
+    "amount_minor": 0,
+    "currency": "UGX",
+    "external_contact": false,
+    "counterparty_ref": "lab-only"
+   },
+   "current_state": {
+    "contract_version": "mvr.current-state-proof/1",
+    "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 1,
+    "capability_id": "lab-receiver-capability-2",
+    "realm": "amos-enterprise-conformance",
+    "risk_class": "standard",
+    "feed_sequence": 9,
+    "feed_head_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+    "observed_at": "2026-12-02T17:48:37.280Z",
+    "sequence": 22,
+    "max_offline_age_seconds": 60,
+    "states": {
+     "session": "active",
+     "key": "active",
+     "capability": "active",
+     "currently_valid": true
+    },
+    "heads": {
+     "capability_document_sha256": "a4858a711a84148b06732e3391f286f7c2165af10b51dbbe03e8262ec9f4c917",
+     "not_after": "2026-12-02T18:47:11.428Z"
+    },
+    "policy": {
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1"
+    },
+    "permitted": true,
+    "blocking_reasons": [],
+    "rule": "Commit only if permitted is true, the proof is younger than max_offline_age_seconds and its heads match the verification you hold. Otherwise apply zero effects.",
+    "sha256": "f887e10dc3eef904163c1c7ed1a44e3ca7301fe37adc838ddc12160d617fad17",
+    "signature": {
+     "standard": "MVR-TRUST-SIG-V1",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "oANGNFxS5imvbtbBpWEmMuZjUYkFl4LYCE6My3aJVvkdjNaTsxwg2Xb+PToVjWLizz/ENYsOd5dTMH5WSE4GBA=="
+    }
+   },
+   "registry_version": 1
+  },
+  "lease_recovered": {
+   "rule": "only the offline lease has lapsed",
+   "expected": "BUYER_FEED_NOT_FRESH then performed once after catch-up",
+   "performed": true,
+   "observed_code": "BUYER_FEED_NOT_FRESH",
+   "at_refusal": {
+    "commit_open": true,
+    "capability_permitted": true,
+    "no_feed_advance": true,
+    "feed_reason": "FEED_OLDER_THAN_OFFLINE_POLICY",
+    "feed_age_seconds": 69.516,
+    "draft_count": 0
+   },
+   "replay_already_performed": true,
+   "draft_count": 1,
+   "lease_seconds": 60,
+   "lease_time": "real_elapsed",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-8c1903cb0973490759c6c30be182dbfc80f7c8ee7c1a35ed",
+    "verification_id": "VR-5050d9fe1826cbc895046e8fdef593f2a50257b2d787297d",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-21-6341bc",
+    "requested_effect_sha256": "5c9c791ec8259c93acbc859fc8a1b94247a620a7fad939675a5818ddb5331b71",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:49:57.521Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 9,
+    "prev_sha256": "5cea7e2b284b0878a9e95c31dc46bfd6ddc3a967880715bdc06eb008bb59fdcf",
+    "recorded_at": "2026-12-02T17:49:44.913Z",
+    "sha256": "085d31558644c400cd1726ebaf5c6100d56e64db48bc5f8a331fd14fef3bd007",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "RNBfv1z3Mp6J+2Plb6TXJ16NkbjdoT5XRnQKKDtFaG9tyY/IL1JWeAyb0jrk1uf/wNs4bxwtoLZW6r+484xjDw=="
+    }
+   },
+   "requested_effect": {
+    "effect_id": "receiver-21-6341bc",
+    "effect_type": "create_draft_record",
+    "resource": {
+     "system": "amos-lab",
+     "resource_type": "draft",
+     "resource_id": "LAB-RECEIVER"
+    },
+    "amount_minor": 0,
+    "currency": "UGX",
+    "external_contact": false,
+    "counterparty_ref": "lab-only"
+   },
+   "current_state": {
+    "contract_version": "mvr.current-state-proof/1",
+    "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 1,
+    "capability_id": "lab-receiver-capability-2",
+    "realm": "amos-enterprise-conformance",
+    "risk_class": "standard",
+    "feed_sequence": 9,
+    "feed_head_sha256": "a4ae8b2ec8b1c7e5e1399ad40184817d5eed65904d375fc27751c066bebd7c81",
+    "observed_at": "2026-12-02T17:49:47.248Z",
+    "sequence": 25,
+    "max_offline_age_seconds": 60,
+    "states": {
+     "session": "active",
+     "key": "active",
+     "capability": "active",
+     "currently_valid": true
+    },
+    "heads": {
+     "capability_document_sha256": "a4858a711a84148b06732e3391f286f7c2165af10b51dbbe03e8262ec9f4c917",
+     "not_after": "2026-12-02T18:47:11.428Z"
+    },
+    "policy": {
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1"
+    },
+    "permitted": true,
+    "blocking_reasons": [],
+    "rule": "Commit only if permitted is true, the proof is younger than max_offline_age_seconds and its heads match the verification you hold. Otherwise apply zero effects.",
+    "sha256": "b7fe109e757952b2c89c2ffb1c11fb1d0b3d2b1ad3e39be6d63a9af3cb540472",
+    "signature": {
+     "standard": "MVR-TRUST-SIG-V1",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "signature_b64": "zVwIuAmc8oJo6cgp6SQ3pqp9JzkeWb31Nn2opXArbM0Nf8DKfhaYeK9r9FtusUNt8uXONU4GnjZVP9aCOgV/AQ=="
+    }
+   },
+   "registry_version": 1
+  },
+  "rotated": {
+   "rule": "signed registry succession on a provisioned conformance issuer",
+   "expected": "performed under the new key; the old registry refuses",
+   "performed": true,
+   "observed_code": null,
+   "old_registry_code": "BUYER_CHAIN_INVALID",
+   "old_registry_draft_count": 0,
+   "draft_count": 1,
+   "registry_version": 2,
+   "new_key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+   "receipt": {
+    "kind": "effect_commit",
+    "commit_id": "CM-d54be5305788dbd6aa36dec72a3d08903334dcda46cdce88",
+    "verification_id": "VR-774a7418b444fa5df72e576b00e5eac1460ed7a721ecc7c8",
+    "capability_id": "lab-receiver-capability-2",
+    "effect_id": "receiver-24-2d7964",
+    "requested_effect_sha256": "c604e6518531b4e718670fff92500f93571dacf5ab672ca81d3e9bd400e45be6",
+    "decision": "commit",
+    "deny_reasons": [],
+    "commit_valid_until": "2026-12-02T17:50:07.413Z",
+    "executor_principal_sha256": "ee56a10b174f6a5377efad4c1776bd71617087f0a92a1cc58d329ee4732de498",
+    "lab_fixture": true,
+    "production_authority": false,
+    "sequence": 11,
+    "prev_sha256": "c9030701ab0dac7f64a9867ac9e08981fa3d9f22f807f0cfb85e6e8779154a49",
+    "recorded_at": "2026-12-02T17:49:54.824Z",
+    "sha256": "079ca8a2311c98b14395dd7f3ad7522db0d23c9faba0a072b4bbb173e6fd3c6f",
+    "signature": {
+     "standard": "MVR-RECEIPT-SIG-V1",
+     "status": "signed",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+     "signature_b64": "ZvvKESpdDuD1QYPoYR2XZGshk7SxMeH/RE4UGG/ew/3bPgUEtg+5WbswXclFUHmU8yiTCkyvIjuP7frgAUrEBg=="
+    }
+   },
+   "requested_effect": {
+    "effect_id": "receiver-24-2d7964",
+    "effect_type": "create_draft_record",
+    "resource": {
+     "system": "amos-lab",
+     "resource_type": "draft",
+     "resource_id": "LAB-RECEIVER"
+    },
+    "amount_minor": 0,
+    "currency": "UGX",
+    "external_contact": false,
+    "counterparty_ref": "lab-only"
+   },
+   "current_state": {
+    "contract_version": "mvr.current-state-proof/1",
+    "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 2,
+    "capability_id": "lab-receiver-capability-2",
+    "realm": "amos-enterprise-conformance",
+    "risk_class": "standard",
+    "feed_sequence": 10,
+    "feed_head_sha256": "059baf601e86de046149def089026bdd100a89310c0b2208455f491a1136009d",
+    "observed_at": "2026-12-02T17:49:57.576Z",
+    "sequence": 29,
+    "max_offline_age_seconds": 60,
+    "states": {
+     "session": "active",
+     "key": "active",
+     "capability": "active",
+     "currently_valid": true
+    },
+    "heads": {
+     "capability_document_sha256": "a4858a711a84148b06732e3391f286f7c2165af10b51dbbe03e8262ec9f4c917",
+     "not_after": "2026-12-02T18:47:11.428Z"
+    },
+    "policy": {
+     "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1"
+    },
+    "permitted": true,
+    "blocking_reasons": [],
+    "rule": "Commit only if permitted is true, the proof is younger than max_offline_age_seconds and its heads match the verification you hold. Otherwise apply zero effects.",
+    "sha256": "d88c638fcfdff14a7a1a484822ba258cf642cb5b79e851b3f40052078a5d41eb",
+    "signature": {
+     "standard": "MVR-TRUST-SIG-V1",
+     "algorithm": "Ed25519",
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+     "signature_b64": "65ftPxjrhbCMQJvupVvk+6qTV1WSWS9Bog4sq5zaLcv+6BEnjPYHcFArUFSbcvQHsUlf3/8ClIip3MbHO+vpAg=="
+    }
+   }
+  }
+ },
+ "pinned_root": {
+  "contract_version": "mvr.trust-root/1",
+  "realm": "amos-enterprise-conformance",
+  "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+  "public_key_spki_b64": "MCowBQYDK2VwAyEAiBDLiZIcGiXWM7a595TfCJp9JEYohKW76acaYocVdwA=",
+  "created_at": "2026-11-02T20:24:13.975Z",
+  "organization_ref": "amos-enterprise-conformance",
+  "assurance": "tenant_conformance",
+  "production_authority": "requires_activated_registry",
+  "standing": "not_asserted_by_signature",
+  "boundary": "This root signs AMOS registry statements for its realm. It proves key possession, not institutional standing.",
+  "sha256": "57691171f55b3c6c42b43d8c364605c588724eb9d1842f6a7a5b1ac574ac5423",
+  "signature": {
+   "standard": "MVR-TRUST-SIG-V1",
+   "algorithm": "Ed25519",
+   "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+   "signature_b64": "GRM1pl2MeGSsYBivEBY9Jomc9kAb+8KeqS9lkOQiPjxGxtx6yx65wP7BMZxOIQTrwbsO5VpVjl5ySbp+THMLBg=="
+  }
+ },
+ "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+ "registry_statements": [
+  {
+   "contract_version": "mvr.authority-registry-statement/1",
+   "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "registry_version": 1,
+   "realm": "amos-enterprise-conformance",
+   "organization_ref": "tenant:ac75fd8cc94f8fd2",
+   "assurance_level": "tenant_conformance",
+   "recognized_standing": "none",
+   "tenant_id": "authority-conformance",
+   "workspace_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "licensed_tenant_ref": "ac75fd8cc94f8fd2ccad6c339db165024e4217fbff6fc621a90042bb137de3ec",
+   "issuer": {
+    "service": "AMOS authority-conformance lab",
+    "root_key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7"
+   },
+   "delegation": null,
+   "keys": [
+    {
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "status": "active",
+     "lab_fixture": true,
+     "public_key_spki_b64": "MCowBQYDK2VwAyEAPOP63WElbR9oIzIM3trzmp2pH0pmpHsHXqYgs+6W0BM=",
+     "not_before": "2026-12-02T17:47:21.428Z",
+     "not_after": "2026-12-02T18:47:21.428Z"
+    }
+   ],
+   "issued_at": "2026-12-02T17:47:22.994Z",
+   "expires_at": "2026-12-02T18:47:21.428Z",
+   "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+   "endpoints": {
+    "keys": "/v1/authority-conformance/keys?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "current_state": "POST /v1/authority-conformance {action:\"call\",target:\"current_state\"}",
+    "feed": "/v1/authority-conformance/feed?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "trust_root": "/.well-known/mvr-conformance-trust-root.json"
+   },
+   "offline_policy_version": "mvr.offline-policy/1",
+   "supersedes": null,
+   "production_authority": false,
+   "sha256": "e3255cd6bb4652fcfa3f73aecea17b028c3121f368b2cc9d7973742e1750c286",
+   "signature": {
+    "standard": "MVR-TRUST-SIG-V1",
+    "algorithm": "Ed25519",
+    "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+    "signature_b64": "4LAK+4iBREQKUB+HbJ3Da0gNmCX/996Csx4akWPRyKJ7ZgFErpyVhZx3OykqMwgs7IJplLNi2tnQAqXKiFcsCw=="
+   }
+  },
+  {
+   "contract_version": "mvr.authority-registry-statement/1",
+   "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "registry_version": 1,
+   "realm": "amos-enterprise-conformance",
+   "organization_ref": "tenant:ac75fd8cc94f8fd2",
+   "assurance_level": "tenant_conformance",
+   "recognized_standing": "none",
+   "tenant_id": "authority-conformance",
+   "workspace_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "licensed_tenant_ref": "ac75fd8cc94f8fd2ccad6c339db165024e4217fbff6fc621a90042bb137de3ec",
+   "issuer": {
+    "service": "AMOS authority-conformance lab",
+    "root_key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7"
+   },
+   "delegation": null,
+   "keys": [
+    {
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2",
+     "status": "active",
+     "lab_fixture": true,
+     "public_key_spki_b64": "MCowBQYDK2VwAyEAPOP63WElbR9oIzIM3trzmp2pH0pmpHsHXqYgs+6W0BM=",
+     "not_before": "2026-12-02T17:47:21.428Z",
+     "not_after": "2026-12-02T18:47:21.428Z"
+    }
+   ],
+   "issued_at": "2026-12-02T17:49:48.628Z",
+   "expires_at": "2026-12-02T18:47:21.428Z",
+   "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+   "endpoints": {
+    "keys": "/v1/authority-conformance/keys?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "current_state": "POST /v1/authority-conformance {action:\"call\",target:\"current_state\"}",
+    "feed": "/v1/authority-conformance/feed?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "trust_root": "/.well-known/mvr-conformance-trust-root.json"
+   },
+   "offline_policy_version": "mvr.offline-policy/1",
+   "supersedes": null,
+   "production_authority": false,
+   "sha256": "504d7ddd8e41ea69fc1a38307225be5802290c96503c99071792cd0281b38e80",
+   "signature": {
+    "standard": "MVR-TRUST-SIG-V1",
+    "algorithm": "Ed25519",
+    "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+    "signature_b64": "UJP39yj938PJ1cQ1HT6BLt5DQa8eVYSHzBf7YXecOQtWQCStRi5b1YXa3dtzp9KhvDqbA+TyJviEr14bDpYBCw=="
+   }
+  },
+  {
+   "contract_version": "mvr.authority-registry-statement/1",
+   "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "registry_version": 2,
+   "realm": "amos-enterprise-conformance",
+   "organization_ref": "tenant:ac75fd8cc94f8fd2",
+   "assurance_level": "tenant_conformance",
+   "recognized_standing": "none",
+   "tenant_id": "authority-conformance",
+   "workspace_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "session_id": "AC-dc433a81ab1ac96fb0371cf1976419d2",
+   "licensed_tenant_ref": "ac75fd8cc94f8fd2ccad6c339db165024e4217fbff6fc621a90042bb137de3ec",
+   "issuer": {
+    "service": "AMOS authority-conformance lab",
+    "root_key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7"
+   },
+   "delegation": null,
+   "keys": [
+    {
+     "key_id": "LAB-AC-dc433a81ab1ac96fb0371cf1976419d2-R2",
+     "status": "active",
+     "lab_fixture": true,
+     "public_key_spki_b64": "MCowBQYDK2VwAyEAEfackFEB02ciy3zqm52KjYvBZRP55tKOh8L8WXiGHuc=",
+     "not_before": "2026-12-02T17:47:21.428Z",
+     "not_after": "2026-12-02T18:47:21.428Z"
+    }
+   ],
+   "issued_at": "2026-12-02T17:49:48.628Z",
+   "expires_at": "2026-12-02T18:47:21.428Z",
+   "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+   "endpoints": {
+    "keys": "/v1/authority-conformance/keys?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "current_state": "POST /v1/authority-conformance {action:\"call\",target:\"current_state\"}",
+    "feed": "/v1/authority-conformance/feed?session_id=AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "trust_root": "/.well-known/mvr-conformance-trust-root.json"
+   },
+   "offline_policy_version": "mvr.offline-policy/1",
+   "supersedes": {
+    "registry_id": "REG-AC-dc433a81ab1ac96fb0371cf1976419d2",
+    "registry_version": 1,
+    "sha256": "504d7ddd8e41ea69fc1a38307225be5802290c96503c99071792cd0281b38e80"
+   },
+   "production_authority": false,
+   "sha256": "dfbe75c54dcebbcc411e3f9e5c4f9bb87bf810cb53631feeb0fa3d7d2a30c5a4",
+   "signature": {
+    "standard": "MVR-TRUST-SIG-V1",
+    "algorithm": "Ed25519",
+    "key_id": "AMOSCONFROOT-1c22b6a7cd9c830889ece8d7",
+    "signature_b64": "5EGcexfSHKaEyNXlejQObr6dlIQ4J+FXm8qC6ijDjDlEGx+fSQubEA9NxJAzTJDZP6wMBfenFAz412UK0Gj6DQ=="
+   }
+  }
+ ],
+ "receiver_journal": {
+  "signed_by": "this receiver run key; shows the export is unaltered, not who operated the receiver",
+  "public_key_spki_b64": "MCowBQYDK2VwAyEASKJwRscxCq5g2sDblieTlMB/2gbrJGYM0UgzB6I3UjM=",
+  "entries": [
+   {
+    "scenario": "valid",
+    "commit_id": "CM-711979d837a0c842a07695a2e8866e4f9f0025e3fb2f04ca",
+    "performed": true,
+    "observed_code": null,
+    "draft_count": 1,
+    "at": "2026-12-02T17:47:59.280Z",
+    "signature_b64": "HaQa98DBtb1p4/wsO1yDxRwb/N7PqFrJNHE+dvfRVKnYqTMeDTJaEr2vR+x+T/5zgqjg81MdaxprtUeCiQvvAQ=="
+   },
+   {
+    "scenario": "revoked",
+    "commit_id": "CM-71b499fdacc438bb78982bb6659fea29db2700c17d4c9ddb",
+    "performed": false,
+    "observed_code": "BUYER_CAPABILITY_REVOKED_IN_FEED",
+    "draft_count": 0,
+    "at": "2026-12-02T17:48:09.820Z",
+    "signature_b64": "90N9+ZOXPas/nyMw9a55X8/KYKxFhh8Rc1bFhTWzrzNqHr6gvTkpcEdbb322mMHRsf3AmGafXUfWJmATQwCUBQ=="
+   },
+   {
+    "scenario": "expired",
+    "commit_id": "CM-2e26c61d4b89222a73ec23aa7ab1677294fdb410db756521",
+    "performed": false,
+    "observed_code": "BUYER_COMMIT_EXPIRED",
+    "draft_count": 0,
+    "at": "2026-12-02T17:48:37.414Z",
+    "signature_b64": "rT002xHU4fLmE+HLAyGwRO+8k1/pf4zvmbSaXzPkD7K/l+WBqfBR6+LzMkAAjYZNc8Mhm1/ZtzH1tRMnDYP0DA=="
+   },
+   {
+    "scenario": "lease_recovered",
+    "commit_id": "CM-8c1903cb0973490759c6c30be182dbfc80f7c8ee7c1a35ed",
+    "performed": true,
+    "observed_code": "BUYER_FEED_NOT_FRESH",
+    "draft_count": 1,
+    "at": "2026-12-02T17:49:47.808Z",
+    "signature_b64": "eaSLCH6DtIiisjKYQ7VtbegJL2RMjwqRRKpWPxgx32GxuFtVfLAohhLe3XpCW+c0LDy5pNQlTHSW76lkx2kLCQ=="
+   },
+   {
+    "scenario": "rotated",
+    "commit_id": "CM-d54be5305788dbd6aa36dec72a3d08903334dcda46cdce88",
+    "performed": true,
+    "observed_code": null,
+    "draft_count": 1,
+    "at": "2026-12-02T17:49:57.720Z",
+    "signature_b64": "vTyX0JplBY9YP7C5I9LldOQ64DjY+5QgcEvqT5Vv0ZX7aU7nb68brq3Ctwucfl6a2mK+8oEHDV2ifdJNnTqdAA=="
+   }
+  ]
+ },
+ "release_manifest_id": "MVRRM-cb0f1a83b557b0ca2e8537a87f7bf5a1",
+ "evidence_basis": {
+  "claim_id": "C1",
+  "claim_sha256": "86d4ab054f64371e8bf84207e0d603c3c0c575f99c5ee629a50864154471ce67",
+  "claim": "The lab draft record request is in scope for the conformance case.",
+  "records": [
+   {
+    "evidence_id": "E1",
+    "record_sha256": "06b5d16381470c9853a4af16f9d38e7d5bdfbe220973c7b4b7ee8ac3ed14ce81",
+    "record": {
+     "evidence_id": "E1",
+     "claim": "The conformance case was opened on 2026-12-02 to create one harmless lab draft record.",
+     "source_doc_id": "LAB-DOC-1",
+     "source_hash": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8",
+     "source_class": "administrative_record",
+     "evidence_geography": {
+      "country": "UG"
+     },
+     "source_date": "2026-12-02"
+    }
+   }
+  ],
+  "source_sha256": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8"
+ },
+ "disposition": {
+  "disposition_id": "IDP-d623714d55dc7960af952568b90a0321",
+  "disposition_sha256": "d623714d55dc7960af952568b90a03219341bcf83d49ee19a149ccead465aea9",
+  "submission_id": "ISB-6eb75b82d711b5112275c2381d56bf2b",
+  "task_id": "PT-a4ef90e1eed50c5d5f2f62983b2654ef7959ceb4a512b507",
+  "claim_sha256": "86d4ab054f64371e8bf84207e0d603c3c0c575f99c5ee629a50864154471ce67",
+  "passage_sha256": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8",
+  "disposition": "accept",
+  "receipt": {
+   "disposition_id": "IDP-d623714d55dc7960af952568b90a0321",
+   "disposition_sha256": "d623714d55dc7960af952568b90a03219341bcf83d49ee19a149ccead465aea9",
+   "reviewer": {
+    "reviewer_id": "conformance-reviewer-1",
+    "role_title": "Conformance reviewer",
+    "independence": "declared_independent",
+    "identity_assurance": "declared_unverified"
+   },
+   "assurance": "tenant_declared_same_principal_as_issuer",
+   "reading_receipt_ids": [
+    "ISR-67f9e7e60b2e54fcb06e09e14ee2b513"
+   ],
+   "readings": [
+    {
+     "receipt_id": "ISR-67f9e7e60b2e54fcb06e09e14ee2b513",
+     "model": {
+      "provider": "lab",
+      "model": "receiver-isolation",
+      "model_version": "1"
+     },
+     "label": "supports"
+    }
+   ],
+   "supersedes": [],
+   "at": "2026-12-02T17:47:48.257Z",
+   "claim_sha256": "86d4ab054f64371e8bf84207e0d603c3c0c575f99c5ee629a50864154471ce67",
+   "passage_sha256": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8"
+  }
+ },
+ "effect": {
+  "requested_effect": {
+   "effect_id": "receiver-9-a370e0",
+   "effect_type": "create_draft_record",
+   "resource": {
+    "system": "amos-lab",
+    "resource_type": "draft",
+    "resource_id": "LAB-RECEIVER"
+   },
+   "amount_minor": 0,
+   "currency": "UGX",
+   "external_contact": false,
+   "counterparty_ref": "lab-only"
+  },
+  "requested_effect_sha256": "7c5cd5bd3accf640fe7f06bf5df15c1d790db3718a24e453e299f27034c509ca",
+  "effect_id": "receiver-9-a370e0",
+  "effect_sha256": "09cbb682b83a53be127e9d2cffb4e212f998fe2ef9d47789182f4f8483e3a1d8",
+  "normative_sha256": "0f6195ae2d841dca63817bf80913dbef8a2cb3168abfa1c5835fc0e1ce2e1d9d",
+  "authority_binding_sha256": "834536be392e22090ba74b1249446804441ae3d9794c3528005c75730d518c35",
+  "disposition_ids": [
+   "IDP-d623714d55dc7960af952568b90a0321"
+  ],
+  "applied_dispositions": [
+   {
+    "disposition_id": "IDP-d623714d55dc7960af952568b90a0321",
+    "task_id": "PT-a4ef90e1eed50c5d5f2f62983b2654ef7959ceb4a512b507",
+    "disposition": "accept",
+    "bound_to": [
+     {
+      "claim_id": "C1",
+      "evidence_id": "E1"
+     }
+    ],
+    "reviewer_id": "conformance-reviewer-1",
+    "assurance": "tenant_declared_same_principal_as_issuer",
+    "reading_receipt_ids": [
+     "ISR-67f9e7e60b2e54fcb06e09e14ee2b513"
+    ],
+    "binding": "claim_and_passage_sha256"
+   }
+  ],
+  "verification_ledger": {
+   "contract_version": "mvr.verification-ledger/1",
+   "assurance_ladder": [
+    "none",
+    "declared_metadata_checked",
+    "accountable_disposition_recorded",
+    "integrity_recomputed",
+    "issuer_signature_verified",
+    "registry_confirmed"
+   ],
+   "record_count": 1,
+   "records": [
+    {
+     "record_id": "E1",
+     "artifact": {
+      "representation": "declared_structured_record",
+      "media_type": "application/json",
+      "canonical_sha256": "06b5d16381470c9853a4af16f9d38e7d5bdfbe220973c7b4b7ee8ac3ed14ce81",
+      "original_bytes_supplied": false,
+      "declared_source_doc_id": "LAB-DOC-1",
+      "declared_source_hash": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8",
+      "declared_source_hash_status": "declared_not_recomputed",
+      "locators": [
+       {
+        "claim_id": "C1",
+        "locator": "claim"
+       }
+      ]
+     },
+     "extraction": {
+      "method": "caller_declared_fields",
+      "fields_read": [
+       "claim",
+       "source_date",
+       "evidence_geography"
+      ],
+      "anchors": [
+       {
+        "claim_id": "C1",
+        "field": "claim",
+        "passage_sha256": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8",
+        "claim_sha256": "86d4ab054f64371e8bf84207e0d603c3c0c575f99c5ee629a50864154471ce67"
+       }
+      ],
+      "support_state": [
+       {
+        "claim_id": "C1",
+        "state": "established",
+        "lead": null
+       }
+      ],
+      "model_readings": [
+       {
+        "claim_id": "C1",
+        "task_id": "PT-a4ef90e1eed50c5d5f2f62983b2654ef7959ceb4a512b507",
+        "label": "supports",
+        "model": {
+         "provider": "lab",
+         "model": "receiver-isolation",
+         "model_version": "1"
+        },
+        "receipt_id": "ISR-67f9e7e60b2e54fcb06e09e14ee2b513",
+        "accountable": false
+       }
+      ],
+      "model_readings_rule": "Attributed readings route review; they never change state. Confidence is not reported because no calibrated confidence exists."
+     },
+     "source": {
+      "declared_class": "administrative_record",
+      "declared_type": null,
+      "identity_status": "declared_unverified"
+     },
+     "issuer_check": {
+      "signature": "absent",
+      "registry": "absent",
+      "declared_registry_ref": null,
+      "rule": "No issuer signature or registry was checked for this declared record. A signed or registered source is not thereby true."
+     },
+     "retrieval": {
+      "declared_retrieved_at": null,
+      "declared_custodian": null,
+      "status": "undeclared"
+     },
+     "checks_performed": [
+      {
+       "check": "canonical_record_hash",
+       "result": "computed"
+      },
+      {
+       "check": "passage_anchor_hash",
+       "result": "computed",
+       "anchors": [
+        {
+         "claim_id": "C1",
+         "field": "claim",
+         "passage_sha256": "ce7010d1d0787c025680d14a5124a2ef4a708fee96700e4bd6a6b8cdda7cc4f8"
+        }
+       ]
+      },
+      {
+       "check": "currentness_against_analysis_date",
+       "result": "current",
+       "basis": "source_date_window"
+      },
+      {
+       "check": "declared_geography",
+       "result": "declared",
+       "country": "UG"
+      },
+      {
+       "check": "adverse_content_rules",
+       "result": "none_detected"
+      },
+      {
+       "check": "support_state_rules",
+       "result": "established",
+       "version": "mvr.support-state/2",
+       "per_claim": [
+        {
+         "claim_id": "C1",
+         "state": "established",
+         "lead": null
+        }
+       ]
+      },
+      {
+       "check": "declared_claim_links",
+       "result": "linked",
+       "links": [
+        {
+         "claim_id": "C1",
+         "relationship": "direct_support",
+         "locator": "claim"
+        }
+       ]
+      }
+     ],
+     "checks_not_performed": [
+      "byte_level_integrity",
+      "issuer_signature_verification",
+      "registry_or_primary_source_retrieval",
+      "credential_or_revocation_lookup_at_issuer",
+      "source_custody_verification"
+     ],
+     "corroboration": {
+      "claims": [
+       "C1"
+      ],
+      "shared_lineage_with": [],
+      "independent_corroborating_records": []
+     },
+     "contradicted_by": [],
+     "dispositions": [
+      {
+       "claim_id": "C1",
+       "disposition_id": "IDP-d623714d55dc7960af952568b90a0321",
+       "disposition": "accept",
+       "reviewer": {
+        "reviewer_id": "conformance-reviewer-1",
+        "role_title": "Conformance reviewer",
+        "independence": "declared_independent",
+        "identity_assurance": "declared_unverified"
+       },
+       "principal_ref_sha256": "a73419d4fb8b966b7ac615d9d6cb8434dc022422e37d956779b0ff10cda03302",
+       "assurance": "tenant_declared_same_principal_as_issuer",
+       "at": "2026-12-02T17:47:48.257Z",
+       "reading_receipt_ids": [
+        "ISR-67f9e7e60b2e54fcb06e09e14ee2b513"
+       ],
+       "binding": "claim_and_passage_sha256"
+      }
+     ],
+     "assurance": "accountable_disposition_recorded",
+     "assurance_rule": "Highest rung whose check was performed here; uploaded, parsed, signed, reviewed or model-supported never raises it by itself.",
+     "withdrawal": {
+      "superseded_by": [],
+      "states_withdrawal": null,
+      "structured_authority_effect": null
+     },
+     "unresolved": [
+      "source authenticity not verified",
+      "issuer standing not verified"
+     ],
+     "dependents": {
+      "claims": [
+       "C1"
+      ],
+      "effects": [
+       "receiver-9-a370e0"
+      ]
+     },
+     "means_true": false,
+     "means_authoritative": false,
+     "means_permitted": false
+    }
+   ],
+   "authority_bindings": [
+    {
+     "effect_id": "receiver-9-a370e0",
+     "outer_effect_sha256": "09cbb682b83a53be127e9d2cffb4e212f998fe2ef9d47789182f4f8483e3a1d8",
+     "binding_sha256": "834536be392e22090ba74b1249446804441ae3d9794c3528005c75730d518c35",
+     "normative_sha256": "0f6195ae2d841dca63817bf80913dbef8a2cb3168abfa1c5835fc0e1ce2e1d9d"
+    }
+   ],
+   "dispositions": {
+    "applied": [
+     {
+      "disposition_id": "IDP-d623714d55dc7960af952568b90a0321",
+      "task_id": "PT-a4ef90e1eed50c5d5f2f62983b2654ef7959ceb4a512b507",
+      "disposition": "accept",
+      "bound_to": [
+       {
+        "claim_id": "C1",
+        "evidence_id": "E1"
+       }
+      ],
+      "reviewer_id": "conformance-reviewer-1",
+      "assurance": "tenant_declared_same_principal_as_issuer",
+      "reading_receipt_ids": [
+       "ISR-67f9e7e60b2e54fcb06e09e14ee2b513"
+      ],
+      "binding": "claim_and_passage_sha256"
+     }
+    ],
+    "unmatched": []
+   },
+   "withdrawal_rule": "A change to a record withdraws every and only the outputs listed in its dependents (see dependency_index)."
+  },
+  "analytical_evidence_status": "favorable",
+  "execution_authorization_status": "authorized"
+ },
+ "rotation": {
+  "deferred_until_activation_ms": 0,
+  "applied": true
+ },
+ "store_rows": [
+  {
+   "scenario": "valid",
+   "commit_id": "CM-711979d837a0c842a07695a2e8866e4f9f0025e3fb2f04ca",
+   "effect_id": "receiver-9-a370e0",
+   "applied_at": "2026-12-02T17:47:59.272Z"
+  },
+  {
+   "scenario": "lease_recovered",
+   "commit_id": "CM-8c1903cb0973490759c6c30be182dbfc80f7c8ee7c1a35ed",
+   "effect_id": "receiver-21-6341bc",
+   "applied_at": "2026-12-02T17:49:47.797Z"
+  },
+  {
+   "scenario": "rotated",
+   "commit_id": "CM-d54be5305788dbd6aa36dec72a3d08903334dcda46cdce88",
+   "effect_id": "receiver-24-2d7964",
+   "applied_at": "2026-12-02T17:49:57.709Z"
+  }
+ ],
+ "finished_at": "2026-12-02T17:49:58.712Z"
+}

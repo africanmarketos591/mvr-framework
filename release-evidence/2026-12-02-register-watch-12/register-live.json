@@ -1,0 +1,858 @@
+{
+ "summary": {
+  "deployment_revision": "2026-12-02.register-watch.12",
+  "checked_at": "2026-12-02T17:20:35.054Z",
+  "rows": 90,
+  "passed": 90,
+  "failed": [],
+  "sacco_served_from": "live",
+  "psp_served_from": "live",
+  "dcp_served_from": "live",
+  "boundary": "Public register surfaces and first-call checks on production. A lookup is a dated copy of a regulator list, not advice or identity verification."
+ },
+ "rows": [
+  {
+   "name": "rw12 the licence-check MCP server answers the client sequence: initialize, initialized, tools/list",
+   "passed": true,
+   "detail": {
+    "protocol": "2025-06-18",
+    "tools": [
+     "kenya_licence_check",
+     "kenya_registers_info"
+    ]
+   }
+  },
+  {
+   "name": "rw12 kenya_licence_check Tala",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on a trad"
+   }
+  },
+  {
+   "name": "rw12 kenya_licence_check Pesapal Limited",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "statement": "\"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01; matched on the licensed company "
+   }
+  },
+  {
+   "name": "rw12 kenya_licence_check Safaricom Sacco",
+   "passed": true,
+   "detail": {
+    "status": "possible_matches",
+    "statement": "No register has exactly this name. Candidates to verify: List of Licensed and Authorised SACCO Societies (Qona Sacco Society Ltd)."
+   }
+  },
+  {
+   "name": "rw12 errors: a short name is a tool error, an unknown tool and an unknown method are JSON-RPC errors; registers info and the server card link",
+   "passed": true,
+   "detail": {
+    "registers": [
+     "ke-cbk-dcp 2026-09-29",
+     "ke-cbk-psp 2026-08-10",
+     "ke-sasra-sacco 2026-03-13"
+    ]
+   }
+  },
+  {
+   "name": "rw11 badge inventure-mobile-limited",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "label": "CBK digital lenders: Listed · 2026-09-29",
+    "etag": "W/\"6ef25f52023e774d0f2dbe9b47dd2f84\""
+   }
+  },
+  {
+   "name": "rw11 badge pesapal-limited",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "label": "CBK payment providers: Listed · 2026-08-10",
+    "etag": "W/\"68bc09b820f0a7eb864d26c137fe1328\""
+   }
+  },
+  {
+   "name": "rw11 badge stima-dt-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "label": "SASRA SACCO list 2026: Deposit-taking licence",
+    "etag": "W/\"d4128bac3d44cd4cd2f1da428d55b512\""
+   }
+  },
+  {
+   "name": "rw11 badge dumisha-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "status": "listed_restricted",
+    "label": "SASRA SACCO list 2026: Credit-only restriction",
+    "etag": "W/\"fe9396a62dcb330abf41c9867d6e73df\""
+   }
+  },
+  {
+   "name": "rw11 badge nufaika-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "status": "listed_revoked",
+    "label": "SASRA SACCO list 2026: Licence revoked",
+    "etag": "W/\"6157224d038d97dc05ed8540d9b1cbec\""
+   }
+  },
+  {
+   "name": "rw11 badge no-such-society",
+   "passed": true,
+   "detail": {
+    "status": "not_in_latest_edition",
+    "label": "SASRA SACCO list 2026: Not in latest edition",
+    "etag": "W/\"96b4135f4f0d3ae88fdb2bc1ff95b47e\""
+   }
+  },
+  {
+   "name": "rw11 the entry page offers the badge snippet, the correction path and the entry feed",
+   "passed": true,
+   "detail": {
+    "owner_box": true
+   }
+  },
+  {
+   "name": "rw11 entry feeds list one item per edition; an unknown entry has no feed",
+   "passed": true,
+   "detail": {
+    "editions": [
+     "2026-03-13",
+     "2025-01-27",
+     "2024-01-30"
+    ]
+   }
+  },
+  {
+   "name": "rw10 entity page inventure-mobile-limited",
+   "passed": true,
+   "detail": {
+    "h1": "Is Tala a licensed lender in Kenya?",
+    "answer": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30."
+   }
+  },
+  {
+   "name": "rw10 entity page safaricom-plc",
+   "passed": true,
+   "detail": {
+    "h1": "Is Safaricom PLC an authorised payment service provider in Kenya?",
+    "answer": "\"Safaricom PLC\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 1, first licensed on 2016-01-01. Approved services as CBK lists them"
+   }
+  },
+  {
+   "name": "rw10 entity page qona-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "h1": "Is Qona Sacco Society Ltd licensed by SASRA?",
+    "answer": "\"Qona Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 113: licensed to carry "
+   }
+  },
+  {
+   "name": "rw10 entity page kumbukumbu-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "h1": "Is Kumbukumbu SACCO Society Ltd licensed by SASRA?",
+    "answer": "\"Kumbukumbu SACCO Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 75: licensed to c"
+   }
+  },
+  {
+   "name": "rw10 entity page unison-sacco-society-ltd",
+   "passed": true,
+   "detail": {
+    "h1": "Is Unison Sacco Society Ltd licensed by SASRA?",
+    "answer": "\"Unison Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 157: licensed to carr"
+   }
+  },
+  {
+   "name": "rw10 register tables link every entry to its page",
+   "passed": true,
+   "detail": {
+    "kenya-digital-credit-providers": 281,
+    "kenya-payment-service-providers": 44,
+    "kenya-saccos": 359
+   }
+  },
+  {
+   "name": "rw10 the register sitemap lists the index, the three registers and every entry page; robots.txt points to it; a spread of pages resolves",
+   "passed": true,
+   "detail": {
+    "urls": 688,
+    "sampled": 58
+   }
+  },
+  {
+   "name": "rw10 an unknown entry name goes to the register search; the IndexNow key file is served; the index links an example page",
+   "passed": true,
+   "detail": {
+    "redirect": "/registers/kenya-saccos/?q=no%20such%20society"
+   }
+  },
+  {
+   "name": "rw9 warm-up: SASRA file re-read by the new parser before the checks",
+   "passed": true,
+   "detail": {
+    "parser": "sasra-sacco-list/3",
+    "waited_seconds": 0
+   }
+  },
+  {
+   "name": "rw9 cited permalink opened exactly as given: ke-cbk-dcp",
+   "passed": true,
+   "detail": {
+    "permalink": "https://africanmarketos.com/registers/kenya-digital-credit-providers/editions/2026-09-29.json",
+    "etag": "W/\"4c704a70d436d7d494f9f89f26558ffe\"",
+    "etag_form": "weak (compressed by the edge)",
+    "rows_sha256": "5667071471d319cd91665c8b5cda7956cd9c78aff530f1265c04c89c68190b5c",
+    "source_sha256": "2baf740a53ffc194aa99001fd81ceee81fffe65a1783468da636109fa4aaacc8"
+   }
+  },
+  {
+   "name": "rw9 cited permalink opened exactly as given: ke-cbk-psp",
+   "passed": true,
+   "detail": {
+    "permalink": "https://africanmarketos.com/registers/kenya-payment-service-providers/editions/2026-08-10.json",
+    "etag": "W/\"cb95406e4bcba758a411dff8c093ff98\"",
+    "etag_form": "weak (compressed by the edge)",
+    "rows_sha256": "f14eb83cd21f4b9c7ff8be486b2b042b2db347ed5821e1c23e2ba5a9ea8e9923",
+    "source_sha256": "d3bca08ea5b39d61092404fe8bb1f1740cd937cf0b77c899b67ee1b7020faace"
+   }
+  },
+  {
+   "name": "rw9 cited permalink opened exactly as given: ke-sasra-sacco",
+   "passed": true,
+   "detail": {
+    "permalink": "https://africanmarketos.com/registers/kenya-saccos/editions/2026-03-13.json",
+    "etag": "W/\"ace1d20309bb2946a4bb36063eea6f36\"",
+    "etag_form": "weak (compressed by the edge)",
+    "rows_sha256": "e25fff466f67fc6a51d665a6c46a09bfe1bd184135d41f89a6a8d8201b4f5508",
+    "source_sha256": "14ee89cb59f47b3bde670284d6bc92c4e760985763e92a6c2fe98a3aae68c89d"
+   }
+  },
+  {
+   "name": "rw9 combined lookup: each result carries its edition link, and the link resolves to the cited hash",
+   "passed": true,
+   "detail": [
+    "ke-cbk-dcp https://africanmarketos.com/registers/kenya-digital-credit-providers/editions/2026-09-29.json",
+    "ke-cbk-psp https://africanmarketos.com/registers/kenya-payment-service-providers/editions/2026-08-10.json",
+    "ke-sasra-sacco https://africanmarketos.com/registers/kenya-saccos/editions/2026-03-13.json"
+   ]
+  },
+  {
+   "name": "rw9 Kumbukumbu: Kenya Gazette Notice 15383 dates its deposit-taking licence from 11 August 2025",
+   "passed": true,
+   "detail": {
+    "statement": "\"Kumbukumbu SACCO Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 75: licensed to carry out deposit-taking business from 2026-01-01 to 2026-12-31; head office in Nairobi County; matched on the society's name. SASRA's Kenya Gazette Notice 15383, published on 2025-10-24, records it as licensed for deposit-taking business from 2025-08-11; so does SASRA's notice in MyGov of 2025-11-25."
+   }
+  },
+  {
+   "name": "rw9 change records: the 2026 list's additions and Kumbukumbu's move carry the notice's own dates",
+   "passed": true,
+   "detail": {
+    "dated": [
+     [
+      "ACK Imani Talent Regulated Non-WDT Sacco",
+      "2025-05-07"
+     ],
+     [
+      "Kenfam Regulated Non-WDT Sacco",
+      "2025-05-07"
+     ],
+     [
+      "Kumbukumbu SACCO Society Ltd",
+      "2025-08-11"
+     ],
+     [
+      "Setyon DT Sacco Society Ltd",
+      "2025-09-11"
+     ],
+     [
+      "Urban Roads Regulated Non-WDT Sacco",
+      "2025-01-01"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "rw9 counties: 2024 Schedule III counties, towns kept as printed, and the 2024 heading",
+   "passed": true,
+   "detail": {
+    "printed": [
+     [
+      "2024-01-30",
+      "Fortune Sacco Society Ltd",
+      null,
+      "Kerugoya"
+     ],
+     [
+      "2024-01-30",
+      "Unison Sacco Society Ltd",
+      null,
+      "Nanyuki"
+     ],
+     [
+      "2024-01-30",
+      "Wananchi Sacco Society Ltd",
+      null,
+      "Othaya"
+     ],
+     [
+      "2025-01-27",
+      "Unison Sacco Society Ltd",
+      null,
+      "Nanyuki"
+     ],
+     [
+      "2026-03-13",
+      "Unison Sacco Society Ltd",
+      null,
+      "Nanyuki"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "rw9 Gazette records: Notice 747 and its corrigendum for 2024, and a PDF hash on every notice",
+   "passed": true,
+   "detail": {
+    "gazette": [
+     "2026-03-13 Notice 1146",
+     "2025-01-27 Notice 657",
+     "2024-01-30 Notice 747"
+    ]
+   }
+  },
+  {
+   "name": "rw9 lender register: Legal Notice 191 of 2026 is stated as the legal basis, without interpretation",
+   "passed": true,
+   "detail": {
+    "legal_basis": "The Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026",
+    "directory": "2026-09-29"
+   }
+  },
+  {
+   "name": "rw9 every register surface is revalidated: no-cache everywhere, an ETag and 304 on data files and lookups; errors keep their own headers",
+   "passed": true,
+   "detail": {
+    "/registers/": {
+     "etag": null,
+     "html": true
+    },
+    "/registers/kenya-saccos/": {
+     "etag": null,
+     "html": true
+    },
+    "/registers/kenya-saccos.json": {
+     "etag": "W/\"43cbfc8426c2a99036e770cd280a987a\"",
+     "html": false
+    },
+    "/registers/kenya-saccos/editions.json": {
+     "etag": "W/\"71cf6d481057853c0176d5fac493fd28\"",
+     "html": false
+    },
+    "/registers/kenya-saccos/changes.json": {
+     "etag": "W/\"10468516a31d6a3026b9d3da0f1ff9e7\"",
+     "html": false
+    },
+    "/registers/kenya-saccos/changes.atom": {
+     "etag": "\"237eecf2e3fb9b82a89893268f078f82\"",
+     "html": false
+    },
+    "/registers/kenya-digital-credit-providers.json": {
+     "etag": "W/\"5df13a073c2e0c8726c448d7099dd2fb\"",
+     "html": false
+    },
+    "/v1/licensing-registers/ke-cbk-psp/lookup?name=Pesapal": {
+     "etag": "W/\"98eb44126bb3accbd1af4dfb49a09594\"",
+     "html": false
+    },
+    "/v1/licensing-registers/lookup?name=Stima": {
+     "etag": "W/\"dc447159b8ea8519475720091b037f3e\"",
+     "html": false
+    }
+   }
+  },
+  {
+   "name": "retest exact Inventure Mobile Kenya Limited",
+   "passed": true,
+   "detail": {
+    "difference": "The search adds “Kenya”.",
+    "statement": "No licensed company has exactly this name. The closest is \"Inventure Mobile Limited\" (entry 108); the search adds “Kenya”. Confirm it is the entity meant. 1 candidate in the Central Bank of Kenya's Directory of Digital C"
+   }
+  },
+  {
+   "name": "retest exact Safaricom Kenya Limited",
+   "passed": true,
+   "detail": {
+    "difference": "The search adds “Kenya”; the search says Limited where the register says PLC.",
+    "statement": "No licensed company has exactly this name. The closest is \"Safaricom PLC\" (entry 1); the search adds “Kenya”; the search says Limited where the register says PLC. Confirm it is the entity meant. 1 candidate in the Centra"
+   }
+  },
+  {
+   "name": "retest exact Stima Non-WDT Sacco",
+   "passed": true,
+   "detail": {
+    "difference": "The search says non-withdrawable deposit-taking (Non-WDT); this society is in Schedule I, licensed for deposit-taking business.",
+    "statement": "The society name matches, but the search names the other SACCO category. 1 candidate in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30: \"Stima DT Sa"
+   }
+  },
+  {
+   "name": "retest exact Accel DT Sacco Society Ltd",
+   "passed": true,
+   "detail": {
+    "difference": "The search says deposit-taking (DT); this society is in Schedule II, authorised for non-deposit-taking business (BOSA only).",
+    "statement": "The society name matches, but the search names the other SACCO category. 1 candidate in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30: \"Accel Regul"
+   }
+  },
+  {
+   "name": "retest exact Inventure Mobile Ltd",
+   "passed": true,
+   "detail": {
+    "difference": null,
+    "statement": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on the licensed company name."
+   }
+  },
+  {
+   "name": "retest exact Safaricom",
+   "passed": true,
+   "detail": {
+    "difference": null,
+    "statement": "\"Safaricom PLC\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 1, first licensed on 2016-01-01; matched on the licensed company name. Approved services"
+   }
+  },
+  {
+   "name": "retest exact Cellulant Kenya Limited",
+   "passed": true,
+   "detail": {
+    "difference": null,
+    "statement": "\"Cellulant Kenya Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 10, first licensed on 2022-01-01; matched on the licensed company name. Approv"
+   }
+  },
+  {
+   "name": "retest exact Stima DT Sacco Society Ltd",
+   "passed": true,
+   "detail": {
+    "difference": null,
+    "statement": "\"Stima DT Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 129: licensed to carry out deposit-taki"
+   }
+  },
+  {
+   "name": "rw8 sacco variant Stima DT Sacco PLC",
+   "passed": true,
+   "detail": {
+    "difference": "The search says PLC where the register says Limited.",
+    "statement": "No society has exactly this name. 1 candidate in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 202"
+   }
+  },
+  {
+   "name": "rw8 sacco variant Stima Kenya DT Sacco",
+   "passed": true,
+   "detail": {
+    "difference": "The search adds “Kenya”.",
+    "statement": "No society has exactly this name. 1 candidate in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 202"
+   }
+  },
+  {
+   "name": "rw8 sacco variant Stima Non-WDT Sacco PLC",
+   "passed": true,
+   "detail": {
+    "difference": "The search says PLC where the register says Limited; the search says non-withdrawable deposit-taking (Non-WDT), and this society is in Schedule I.",
+    "statement": "No society has exactly this name. 1 candidate in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 202"
+   }
+  },
+  {
+   "name": "rw8 sacco names that stay exact, and society-name wording in lookups and the data file",
+   "passed": true,
+   "detail": {
+    "sacco_legal_name": "The society name as SASRA lists it. The words Sacco, Society, DT, Regulated and Non-WDT, and Ltd or Limited, are left ou",
+    "cbk_legal_name": "The licensed company name. Ltd and Limited count as one legal form, and leaving out the legal form or a country word sti"
+   }
+  },
+  {
+   "name": "retest reasons: Nufaika and PESA Sacco carry distinct reasons",
+   "passed": true,
+   "detail": {
+    "nufaika": "\"Nufaika Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule IV, entry 1: ceased business ",
+    "pesa": "\"PESA Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule V, entry 1: did not renew its au"
+   }
+  },
+  {
+   "name": "retest all registers: one lookup, the index, the OpenAPI and the server card",
+   "passed": true,
+   "detail": {
+    "statement": "\"Safaricom PLC\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 1, first licensed on 2016-01-01; matched on the licensed company nam"
+   }
+  },
+  {
+   "name": "retest atlas: live regulator register nodes on the page and in the contract",
+   "passed": true,
+   "detail": {
+    "bytes": 14358
+   }
+  },
+  {
+   "name": "retest party: lender",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named lender \"Tala\": \"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matc"
+   }
+  },
+  {
+   "name": "retest party: payment provider",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named payment provider \"Pesapal Limited\": \"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01"
+   }
+  },
+  {
+   "name": "retest party: SACCO",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named SACCO \"Dumisha\": \"Dumisha SACCO Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule III, entry 1: "
+   }
+  },
+  {
+   "name": "psp: data file read live from CBK by the new parser",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "source_updated_on": "2026-08-10",
+    "entry_count": 44,
+    "source_sha256": "d3bca08ea5b39d61092404fe8bb1f1740cd937cf0b77c899b67ee1b7020faace",
+    "same_file_as_seed": true,
+    "retrieved_at": "2026-11-29T10:45:00Z",
+    "checked_at": "2026-12-02T13:51:26.150Z",
+    "last_check": {
+     "at": "2026-12-02T13:51:26.631Z",
+     "status": "unchanged",
+     "source_updated_on": "2026-08-10"
+    }
+   }
+  },
+  {
+   "name": "psp lookup Pesapal Limited",
+   "passed": true,
+   "detail": {
+    "statement": "\"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01; matched on the licensed company name. Approved services as CBK lists them: to process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "11:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Safaricom",
+   "passed": true,
+   "detail": {
+    "statement": "\"Safaricom PLC\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 1, first licensed on 2016-01-01; matched on the licensed company name. Approved services as CBK lists them: to issue, process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "1:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Airtel Money",
+   "passed": true,
+   "detail": {
+    "statement": "\"Airtel Money Kenya Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 2, first licensed on 2022-01-21; matched on the licensed company name. Approved services as CBK lists them: to issue, process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants.",
+    "matches": [
+     "2:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Pesa Pal",
+   "passed": true,
+   "detail": {
+    "statement": "No entry has exactly this name. \"Pesapal Limited\", entry 11, has the same letters spaced differently; confirm it is the entity meant. 1 candidate in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "11:spacing_variant"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Paystack",
+   "passed": true,
+   "detail": {
+    "statement": "No entry has exactly this name. 1 candidate in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "21:partial_words"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Mobile Money",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in payment provider names. Add the distinctive part of the name, or search the company that runs the app or wallet.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp lookup M-Pesa",
+   "passed": true,
+   "detail": {
+    "statement": "\"M-PESA\" is a product, not a company. Safaricom's own M-PESA page (https://www.safaricom.co.ke/main-mpesa) names it as a service of \"Safaricom PLC\", entry 1. Confirm before relying on it. Approved services as CBK lists them: to issue, process, store, send and facilitate mobile money payments; to provide a platform that facilitates processing of payments on behalf of merchants. 1 candidate in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10; verify against the regulator's directory before relying on any of them.",
+    "matches": [
+     "1:product_of_company"
+    ]
+   }
+  },
+  {
+   "name": "psp lookup Example Unlisted Wallet",
+   "passed": true,
+   "detail": {
+    "statement": "No entry with this name appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10. The directory lists authorised providers by company name; an app, wallet or payment brand can belong to a company with another name, and a merchant that takes payments through an authorised provider is not listed itself. CBK lists banks separately. Check the regulator's lists before concluding anything.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp lookup x",
+   "passed": true,
+   "detail": {
+    "statement": "Give a company or app name of 2 to 120 characters.",
+    "matches": []
+   }
+  },
+  {
+   "name": "psp: page with result card, services table, irregular files and no contacts",
+   "passed": true,
+   "detail": {
+    "bytes": 31982
+   }
+  },
+  {
+   "name": "psp: permanent editions and change feeds",
+   "passed": true,
+   "detail": {
+    "editions": [
+     "2026-08-10 (seed)",
+     "2026-06-17 (seed)",
+     "2026-05-15 (seed)"
+    ],
+    "changes": [
+     "2026-06-17>2026-08-10 +1 -0 ~0 s0",
+     "2026-05-15>2026-06-17 +1 -0 ~0 s0"
+    ]
+   }
+  },
+  {
+   "name": "index page lists all three registers",
+   "passed": true
+  },
+  {
+   "name": "discovery files name all three registers",
+   "passed": true,
+   "detail": {
+    "llms_chars": 7975
+   }
+  },
+  {
+   "name": "sacco: data file read live from SASRA with standings from schedules",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "licence_year": 2026,
+    "source_updated_on": "2026-03-13",
+    "entry_count": 359,
+    "schedules": [
+     "I:licensed_deposit_taking:176",
+     "II:authorised_non_deposit_taking:176",
+     "III:restricted_credit_only:5",
+     "IV:revoked:1",
+     "V:revoked:1"
+    ],
+    "source_sha256": "14ee89cb59f47b3bde670284d6bc92c4e760985763e92a6c2fe98a3aae68c89d",
+    "same_file_as_seed": true,
+    "retrieved_at": "2026-11-29T12:44:27Z",
+    "checked_at": "2026-12-02T09:06:58.464Z",
+    "last_check": {
+     "at": "2026-12-02T09:06:58.795Z",
+     "status": "unchanged",
+     "source_updated_on": "2026-03-13"
+    }
+   }
+  },
+  {
+   "name": "sacco lookup Stima",
+   "passed": true,
+   "detail": {
+    "statement": "\"Stima DT Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 129: licensed to carry out deposit-taking business from 2026-01-01 to 2026-12-31; head office in Nairobi County; matched on the society's name.",
+    "matches": [
+     "I129:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Accel",
+   "passed": true,
+   "detail": {
+    "statement": "\"Accel Regulated Non-WDT-Sacco\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule II, entry 3: authorised to undertake specified non-deposit-taking business (BOSA only) from 2026-01-01 to 2026-12-31; it is not in Schedule I, the deposit-taking list; head office in Nairobi County; matched on the society's name.",
+    "matches": [
+     "II3:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Dumisha",
+   "passed": true,
+   "detail": {
+    "statement": "\"Dumisha SACCO Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule III, entry 1: issued a conditionally restricted licence or authorisation limited to credit-only business from 2026-01-01 to 2026-12-31; SASRA's list states it may not take new or further deposits; head office in Samburu County; matched on the society's name.",
+    "matches": [
+     "III1:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Nufaika",
+   "passed": true,
+   "detail": {
+    "statement": "\"Nufaika Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule IV, entry 1: ceased business on merging its membership with another regulated SACCO; its licence was revoked on expiry; SASRA's list states it may not undertake regulated SACCO business (schedule heading: \"LIST OF SACCO SOCIETY WHICH CEASED UNDERTAKING BUSINESS IN KENYA UPON MERGER OF MEMBERSHIP WITH ANOTHER REGULATED SACCO SOCIETY, AND WHOSE LICENSE STAND REVOKED UPON EXPIRY ON 31ST DECEMBER 2025, AND…\"); matched on the society's name.",
+    "matches": [
+     "IV1:legal_name"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Safaricom Sacco",
+   "passed": true,
+   "detail": {
+    "statement": "No society has exactly this name. SASRA's list for 2024 named \"Safaricom Sacco Society Ltd\"; in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30 the society with the same postal box is \"Qona Sacco Society Ltd\" (Schedule I, entry 113, licensed for deposit-taking business, Nairobi County). Confirm it is the society meant before relying on it.",
+    "matches": [
+     "I113:previous_name"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Pillar",
+   "passed": true,
+   "detail": {
+    "statement": "No society has exactly this name. 3 candidates in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30: \"Eco – Pillar Sacco Society Ltd\" (Schedule I, entry 31, licensed for deposit-taking business, West Pokot County); \"Golden Pillar Sacco Society Ltd\" (Schedule I, entry 42, licensed for deposit-taking business, Meru County); \"K – Pillar Sacco Society Ltd\" (Schedule I, entry 60, licensed for deposit-taking business, Bomet County). Verify against SASRA's list before relying on any of them.",
+    "matches": [
+     "I31:partial_words",
+     "I42:partial_words",
+     "I60:partial_words"
+    ]
+   }
+  },
+  {
+   "name": "sacco lookup Sacco Society",
+   "passed": true,
+   "detail": {
+    "statement": "Every word in the name is common in SACCO names. Add the distinctive part of the name.",
+    "matches": []
+   }
+  },
+  {
+   "name": "sacco lookup Example Unlisted Sacco",
+   "passed": true,
+   "detail": {
+    "statement": "No society with this name appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30. The list covers SACCO societies that SASRA regulates. SACCOs it does not regulate, generally smaller ones, are overseen under the Co-operative Societies Act and do not appear in it, and a society can be known by a shorter name. Check with SASRA before concluding anything.",
+    "matches": []
+   }
+  },
+  {
+   "name": "sacco lookup x",
+   "passed": true,
+   "detail": {
+    "statement": "Give a company or app name of 2 to 120 characters.",
+    "matches": []
+   }
+  },
+  {
+   "name": "sacco: page with result card, restricted and revoked box, schedules and no addresses",
+   "passed": true,
+   "detail": {
+    "bytes": 112268
+   }
+  },
+  {
+   "name": "sacco: editions with the 2025 list recorded, and change feeds with standing changes",
+   "passed": true,
+   "detail": {
+    "editions": [
+     "2026-03-13 (seed)",
+     "2025-01-27 (seed)",
+     "2024-01-30 (seed)"
+    ],
+    "changes": [
+     "2025-01-27>2026-01-01 +4 -2 ~0 standing 8",
+     "2024-01-30>2025-01-01 +0 -2 ~9 standing 4"
+    ]
+   }
+  },
+  {
+   "name": "dcp: data file read live by its parser",
+   "passed": true,
+   "detail": {
+    "served_from": "live",
+    "source_updated_on": "2026-09-29",
+    "entry_count": 281,
+    "checked_at": "2026-12-02T09:44:59.125Z"
+   }
+  },
+  {
+   "name": "dcp lookup Tala",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Tala Limited",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Flash Pesa",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup Credit Limited",
+   "passed": true
+  },
+  {
+   "name": "dcp lookup x",
+   "passed": true
+  },
+  {
+   "name": "dcp: page links the payment register and keeps its card",
+   "passed": true
+  },
+  {
+   "name": "MCP: a payments decision checks the named payment provider",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named payment provider \"Pesapal\": \"Pesapal Limited\" appears in the Central Bank of Kenya's Directory of Authorized Payment Service Providers as at 2026-08-10, as entry 11, first licensed on 2021-06-01; matched on the licensed company name. Approved services as CBK lists them: to process,",
+    "status": "activation_ready"
+   }
+  },
+  {
+   "name": "MCP: a credit decision that only mentions repayments gets the lender check alone",
+   "passed": true
+  },
+  {
+   "name": "MCP: a credit decision naming a lender and a payment provider checks both",
+   "passed": true
+  },
+  {
+   "name": "MCP: buyer and lender still checks the lender",
+   "passed": true
+  },
+  {
+   "name": "MCP: a decision that names a SACCO checks it",
+   "passed": true,
+   "detail": {
+    "statement": "Checked the named SACCO \"Stima Sacco\": \"Stima DT Sacco Society Ltd\" appears in SASRA's list of licensed and authorised SACCO societies for 2026, published as Kenya Gazette Notice 1146 on 2026-01-30, in Schedule I, entry 129: licensed to carry out deposit-taking business from 2026-01-01 to 2026-12-31"
+   }
+  },
+  {
+   "name": "MCP: a restricted SACCO is reported as restricted",
+   "passed": true
+  },
+  {
+   "name": "MCP: outside Kenya is unchanged",
+   "passed": true
+  }
+ ]
+}
