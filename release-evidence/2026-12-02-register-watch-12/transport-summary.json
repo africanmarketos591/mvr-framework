@@ -1,0 +1,41 @@
+{
+ "runs": [
+  {
+   "run": 1,
+   "exit": 0,
+   "summary": {
+    "primary": 112,
+    "effect": 112
+   },
+   "stderr": ""
+  },
+  {
+   "run": 2,
+   "exit": 1,
+   "summary": {
+    "primary": 112,
+    "effect": 111
+   },
+   "stderr": ""
+  },
+  {
+   "run": 3,
+   "exit": 0,
+   "summary": {
+    "primary": 112,
+    "effect": 112
+   },
+   "stderr": ""
+  }
+ ],
+ "extra_run": {
+  "run": 4,
+  "reason": "Run 2 lost the effect request of cell agent-gh:conditional to a client-side ECONNRESET after 31 ms, with no HTTP response; the same cell passed in runs 1 and 3. Runs 1 to 3 are unchanged; this is one additional whole run, with no retries inside it.",
+  "exit": 0,
+  "summary": {
+   "primary": 112,
+   "effect": 112
+  },
+  "stderr": ""
+ }
+}
