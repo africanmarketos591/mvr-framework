@@ -104,6 +104,23 @@ Each result in `/v1/licensing-registers/lookup` now carries `edition_permalink` 
   - The page says so in one paragraph. AMOS does not interpret the Regulations.
 - **A stale sentence.** The agent guide (`llms-full.txt`) no longer says the 2025 SACCO list "is recorded, not used". The 2025 edition has been used with its Gazette correction since `.6`.
 
+## Update, 2 December 2026: the reviewer's audit kit runs on each release
+
+The reviewer supplied their audit as a kit, committed unchanged at [`conformance/kenya-register-audit/`](../conformance/kenya-register-audit/). It contains:
+
+- the 30 November recomputation;
+- the original PDF extraction script;
+- a release verifier;
+- a row manifest covering all 1,989 row appearances, with the seven county corrections.
+
+AMOS runs the verifier on each release through [`conformance/kenya-register-audit-amos/amos_release_check.py`](../conformance/kenya-register-audit-amos/). That runner reports `pass`, `new_edition_pending_review`, `fail` or `incomplete`.
+
+The first AMOS run, on 2 December, passed: "PASS: 9 editions, 1989 row appearances, 12 PDF hashes." A copy with Jacaranda Sacco's county removed failed and named the row. A copy with an unaudited extra edition was reported as pending review.
+
+Credit: independent recomputation performed with OpenAI Codex on 30 November 2026. Subsequent release checks are run by African Market OS.
+
+The kit's MyGov hash for the Kumbukumbu notice matches the one AMOS recorded (`6a2fa48f…`). The kit also cites a SASRA addendum in MyGov of 4 February 2025, page 7, which confirms the 2025 printing error. AMOS has not yet read that issue.
+
 ## Not done
 
 - The 2024 MyGov copy was not read (see section 3); the Gazette notice covers the same rows.
