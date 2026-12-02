@@ -121,6 +121,16 @@ Credit: independent recomputation performed with OpenAI Codex on 30 November 202
 
 The kit's MyGov hash for the Kumbukumbu notice matches the one AMOS recorded (`6a2fa48f…`). The kit also cites a SASRA addendum in MyGov of 4 February 2025, page 7, which confirms the 2025 printing error. AMOS has not yet read that issue.
 
+## Update, 3 December 2026: the two follow-ups are closed
+
+The reviewer confirmed that all 16 kit files in the repository match the ZIP byte for byte, and named two follow-ups.
+
+1. **Fingerprint access.** AMOS's edge refused Python's default client on `/registers/`. A Cloudflare Configuration Rule now exempts `/registers` and its subpaths on AMOS's two hostnames from the Browser Integrity Check. From the network that had received the 403, the unmodified `check_fingerprint.py` then reproduced the expected fingerprint `87160e2c…` and exited 0. Other website pages still apply the check. See [`conformance/kenya-register-audit-amos/`](../conformance/kenya-register-audit-amos/).
+2. **Good Hope citation.** In `2026-12-03.register-watch.13`, the 2025 edition's correction keeps Gazette Notice 657 as its source and gains `confirmed_by`: SASRA's addendum in MyGov of 4 February 2025, page 7.
+   - **The addendum:** whole issue 6,025,045 bytes, SHA-256 `bdc05ea5…`. It lists "46 Good Hope Sacco Society Ltd", Narok, and attributes the omissions and repeats to a print-design error in MyGov of 28 January 2025.
+   - **The government copy:** the note on the Government Advertising Agency copy now cites the same addendum.
+   - **No row changed:** the independent audit kit still passes.
+
 ## Not done
 
 - The 2024 MyGov copy was not read (see section 3); the Gazette notice covers the same rows.
