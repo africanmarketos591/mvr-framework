@@ -37,6 +37,13 @@ Its requests are counted in their own telemetry path bucket, `mcp_registers`, us
 
 ## Limits
 
-- Release tests send the exact request sequence an MCP client sends, with hand-built requests. No off-the-shelf MCP client has been run against the server yet.
+- **Tested with a real client.** After the deploy, the official MCP TypeScript SDK (`@modelcontextprotocol/sdk` 1.32.0, `Client` with `StreamableHTTPClientTransport`) connected to the live server and passed 5 of 5 checks:
+  - it connected;
+  - it listed both read-only tools;
+  - it called `kenya_licence_check` for Tala and received the entry page;
+  - it called `kenya_registers_info`;
+  - it received a tool error for a one-letter name.
+
+  The result is in the release evidence as `sdk-client-check.json`. Release tests also replay the client's request sequence offline. No assistant product (ChatGPT, Claude or others) has been connected to it yet.
 - The server is not yet listed in any MCP directory.
 - It answers about the three Kenyan registers only. It does not verify identity, and it does not say whether any particular activity needs a licence.
