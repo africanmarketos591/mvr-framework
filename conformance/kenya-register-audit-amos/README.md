@@ -38,13 +38,24 @@ AMOS does not extend the independent baseline itself. A new edition stays `new_e
   - The same editions, saved, with Jacaranda Sacco's county removed: `fail`, naming the row and field.
   - The same editions with an extra, unaudited lender edition added to the index: `new_edition_pending_review`.
 
-## A finding about AMOS's own site
+## A finding about AMOS's own site, fixed on 2 December 2026
 
-When `check_fingerprint.py` is run as supplied, it fails from AMOS's network with `HTTP 403`.
+On 2 December, `check_fingerprint.py` run as supplied failed from AMOS's network with `HTTP 403`.
 
-- **Cause:** Cloudflare's edge in front of AMOS refuses Python's default client identity (`Python-urllib`) on `/registers/` pages and files. Other identities, including the kit's own `KenyaRegisterAudit/1.0`, are allowed. The `/v1/` API and `/mcp/registers` accept `Python-urllib`.
-- **Until the edge rule changes:** run the fingerprint check with a client identity set. For example, install a `urllib` opener with a `User-Agent` header before running it.
-- **The fix:** an edge setting, not a code change. It is with the site owner.
+**Cause.** Cloudflare's Browser Integrity Check refused Python's default client identity (`Python-urllib`) on `/registers/` pages and files. The `/v1/` API and `/mcp/registers` were already exempt.
+
+**Fix.** At 21:27 UTC the same day, AMOS added a Cloudflare Configuration Rule, "AMOS public registers - programmatic clients". It turns the check off for:
+
+- hostnames `africanmarketos.com` and `www.africanmarketos.com`;
+- paths starting with `/registers/`, or the path `/registers`.
+
+This mirrors the rule that already exempts the API and MCP paths.
+
+**Checked afterwards from the same network:**
+
+- `Python-urllib` received `200` on the editions index, a register page, `/registers` and a badge.
+- The unmodified `check_fingerprint.py` (SHA-256 `16ca2d28…`) printed `87160e2cdb784275330bf5ad56f321b25a70c416047fb7feffa6b890c692c2f4` and exited 0.
+- Other website pages still refuse `Python-urllib` (for example `/about-us/` returns `403`), so the check stays on everywhere else.
 
 ## Limits
 
