@@ -32,6 +32,7 @@ AMOS does not extend the independent baseline itself. A new edition stays `new_e
 
 - **Register files** were read live from production.
 - **Regulator PDFs** were read from saved copies named by their SHA-256, because the Government Advertising Agency host (`gaa.go.ke`) did not finish sending its file within three minutes. The other 11 PDFs downloaded live with the expected sizes. The kit checks the bytes and hash of every saved copy, so the saved copies prove the same thing.
+- **The same check, fully live.** The repository's `Kenya register independent audit` workflow ran the same check on GitHub's runner (Python 3.12.3) with nothing saved, downloading all 12 regulator PDFs live. It passed with the same result in under a minute. The slow `gaa.go.ke` download is therefore specific to AMOS's local network.
 - **The kit's standalone `check_fingerprint.py`** printed the expected projection fingerprint, `87160e2cdb784275330bf5ad56f321b25a70c416047fb7feffa6b890c692c2f4`.
 - **Two controls:**
   - The same editions, saved, with Jacaranda Sacco's county removed: `fail`, naming the row and field.
