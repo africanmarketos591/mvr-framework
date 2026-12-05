@@ -35,9 +35,15 @@ jobs:
         with:
           node-version: "24.11.0"
 
+      # The published collection is unchanged. This run uses a copy that names itself mvr-public-contract-ci/postman, so
+      # the Worker counts its sandbox calls as a first-party contract check rather than as outside use.
+      - name: Identify this run as a first-party contract check
+        run: |
+          node -e "const fs=require('fs');const c=JSON.parse(fs.readFileSync('postman/mvr-core-v6.32.0.postman_collection.json','utf8'));c.event=[...(c.event||[]),{listen:'prerequest',script:{type:'text/javascript',exec:[\"pm.request.headers.upsert({key:'User-Agent',value:'mvr-public-contract-ci/postman'});\"]}}];fs.writeFileSync(process.env.RUNNER_TEMP+'/mvr-core-ci.postman_collection.json',JSON.stringify(c));"
+
       - name: Run Newman against MVR sandbox
         run: |
-          npx --yes newman@6.2.1 run postman/mvr-core-v6.32.0.postman_collection.json \
+          npx --yes newman@6.2.1 run "$RUNNER_TEMP/mvr-core-ci.postman_collection.json" \
             --env-var MVR_BASE_URL=https://africanmarketos.com \
             --env-var MVR_API_KEY=mvr-demo-key-2026 \
             --timeout-request 90000 \

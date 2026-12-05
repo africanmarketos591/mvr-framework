@@ -1,0 +1,68 @@
+{
+ "deployment_revision": "2026-12-05.harness-truth.1",
+ "day": "2026-12-05",
+ "checked_at": "2026-12-05T21:56:43.220Z",
+ "passed": 5,
+ "total": 5,
+ "rows": [
+  {
+   "name": "dt1 the served build is 2026-12-05.harness-truth.1",
+   "passed": true,
+   "detail": {
+    "deployment_revision": "2026-12-05.harness-truth.1"
+   }
+  },
+  {
+   "name": "dt1 release checks (amos-release-check) are first-party: three script loads and two tool calls add nothing",
+   "passed": true,
+   "detail": {
+    "browser_team_network": [
+     1,
+     1
+    ],
+    "tool_calls_team_network": [
+     690,
+     690
+    ]
+   }
+  },
+  {
+   "name": "dt1 a real-browser script load from the team network is counted on the team line, not as outside",
+   "passed": true,
+   "detail": {
+    "team_network": [
+     1,
+     2
+    ],
+    "outside": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "name": "dt1 a browser-like page fetch that does not load the script is not counted as a browser page load",
+   "passed": true,
+   "detail": {
+    "team_network": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "name": "dt1 an agent tool call from the team network is counted on the team line, not as outside",
+   "passed": true,
+   "detail": {
+    "team_network": [
+     690,
+     691
+    ],
+    "outside": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

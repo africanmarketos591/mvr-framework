@@ -1,0 +1,62 @@
+{
+ "summary": {
+  "client": "@modelcontextprotocol/sdk 1.32.0 Client + StreamableHTTPClientTransport",
+  "endpoint": "https://africanmarketos.com/mcp/registers",
+  "checked_at": "2026-12-05T22:28:01.040Z",
+  "rows": 5,
+  "passed": 5,
+  "failed": []
+ },
+ "rows": [
+  {
+   "name": "SDK client connects (initialize and initialized)",
+   "passed": true,
+   "detail": {
+    "server": {
+     "name": "amos-kenya-registers",
+     "title": "Kenya licence check by African Market OS",
+     "version": "1.0.0",
+     "websiteUrl": "https://africanmarketos.com/registers/"
+    },
+    "instructions": "Call kenya_licence_check when a user asks whether a lender, loan app, payment provider or SACCO in Kenya is licensed or "
+   }
+  },
+  {
+   "name": "SDK client lists two read-only tools",
+   "passed": true,
+   "detail": {
+    "tools": [
+     "kenya_licence_check",
+     "kenya_registers_info"
+    ]
+   }
+  },
+  {
+   "name": "SDK client calls kenya_licence_check for Tala and gets the entry page",
+   "passed": true,
+   "detail": {
+    "status": "listed",
+    "entity_page": "https://africanmarketos.com/registers/kenya-digital-credit-providers/inventure-mobile-limited/",
+    "text": "\"Inventure Mobile Limited\" (trading as Tala) appears in the Central Bank of Kenya's Directory of Digital Credit Providers updated on 2026-09-29, as entry 108, licensed on 2023-01-30; matched on a trad"
+   }
+  },
+  {
+   "name": "SDK client calls kenya_registers_info",
+   "passed": true,
+   "detail": {
+    "registers": [
+     "ke-cbk-dcp 2026-09-29",
+     "ke-cbk-psp 2026-08-10",
+     "ke-sasra-sacco 2026-03-13"
+    ]
+   }
+  },
+  {
+   "name": "SDK client gets a tool error for a one-letter name",
+   "passed": true,
+   "detail": {
+    "message": "name must be a string of 2 to 120 characters."
+   }
+  }
+ ]
+}
