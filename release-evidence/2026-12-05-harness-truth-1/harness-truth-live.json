@@ -1,0 +1,105 @@
+{
+ "deployment_revision": "2026-12-05.harness-truth.1",
+ "checked_at": "2026-12-05T21:53:18.787Z",
+ "passed": 6,
+ "total": 6,
+ "rows": [
+  {
+   "name": "ht1 the served build is 2026-12-05.harness-truth.1",
+   "passed": true,
+   "detail": {
+    "deployment_revision": "2026-12-05.harness-truth.1"
+   }
+  },
+  {
+   "name": "ht1 a licensed REST first call by the release suite (amos-r8-verify) is stored as first-party with its country",
+   "passed": true,
+   "detail": {
+    "observed_at": "2026-12-05T21:52:47.121Z",
+    "route_use": "first_call_activation",
+    "cf_country": "UG",
+    "ci_likely": true,
+    "internal_test": false,
+    "agent_family": "other_client"
+   }
+  },
+  {
+   "name": "ht1 a licensed MCP first call by the release suite carries the caller country and is first-party",
+   "passed": true,
+   "detail": {
+    "observed_at": "2026-12-05T21:53:03.185Z",
+    "route_use": "licensed_mcp_first_call",
+    "cf_country": "UG",
+    "ci_likely": true,
+    "internal_test": false,
+    "agent_family": "other_client"
+   }
+  },
+  {
+   "name": "ht1 a licensed MCP first call by an unflagged agent carries the caller country and is not flagged",
+   "passed": true,
+   "detail": {
+    "observed_at": "2026-12-05T21:53:10.746Z",
+    "route_use": "licensed_mcp_first_call",
+    "cf_country": "UG",
+    "ci_likely": false,
+    "internal_test": false,
+    "agent_family": "other_client"
+   }
+  },
+  {
+   "name": "ht1 the Postman workflow sandbox calls from GitHub runners are stored as first-party",
+   "passed": true,
+   "detail": [
+    {
+     "run_id": 47570498502,
+     "event": "pull_request",
+     "head_sha": "20ce4e8fd501d2a151a56d261dea9fc969d0abb3",
+     "started_at": "2026-12-05T21:19:22Z",
+     "sandbox_calls": 5,
+     "countries": [
+      "US"
+     ],
+     "paths": [
+      "/v1/auth-check",
+      "/v1/entity-resolve",
+      "/v1/evidence-completeness",
+      "/v1/context/compile",
+      "/v1/decision-check"
+     ],
+     "all_ci_likely": true
+    },
+    {
+     "run_id": 47573559497,
+     "event": "workflow_dispatch",
+     "head_sha": "20ce4e8fd501d2a151a56d261dea9fc969d0abb3",
+     "started_at": "2026-12-05T21:51:41Z",
+     "sandbox_calls": 5,
+     "countries": [
+      "US"
+     ],
+     "paths": [
+      "/v1/auth-check",
+      "/v1/entity-resolve",
+      "/v1/evidence-completeness",
+      "/v1/context/compile",
+      "/v1/decision-check"
+     ],
+     "all_ci_likely": true
+    }
+   ]
+  },
+  {
+   "name": "ht1 operator digests go only to the plain-text alert destination; the lead-only bridge is a separate secret",
+   "passed": true,
+   "detail": {
+    "operator_destination_bindings": [
+     "MVR_ALERTS_URL"
+    ],
+    "operator_destination_host": "formspree.io",
+    "lead_only_binding": "MVR_LEAD_ALERT_HOSTINGER_URL (secret; value not read)",
+    "digest_enabled": true
+   }
+  }
+ ]
+}
