@@ -1,0 +1,37 @@
+{
+ "digest_day": "2026-12-05",
+ "checked_at": "2026-12-06T06:12:18.800Z",
+ "passed": 3,
+ "total": 3,
+ "rows": [
+  {
+   "name": "a durable digest delivery for 2026-12-05 is recorded",
+   "passed": true,
+   "detail": {
+    "records": 1,
+    "durable_deliveries": 1
+   }
+  },
+  {
+   "name": "the digest reached its operator destination with a 2xx status",
+   "passed": true,
+   "detail": [
+    {
+     "destination_host": "formspree.io",
+     "status": 200,
+     "attempt": 1,
+     "checked_at": "2026-12-06T06:00:55.977Z",
+     "provider_ok": true
+    }
+   ]
+  },
+  {
+   "name": "the WordPress lead bridge is named as excluded, with the reason",
+   "passed": true,
+   "detail": {
+    "target": "africanmarketos.com/wp-json/mvr/v1/lead-alert-v2",
+    "reason": "lead_only_receiver: the WordPress lead bridge validates lead fields and rejected every operational digest with HTTP 400 invalid_payload; digests have not been sent to it since 2026-09-26"
+   }
+  }
+ ]
+}
