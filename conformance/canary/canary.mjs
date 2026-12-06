@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {loadReleases, newestRelease, servingVerdict} from './releases.mjs';
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const args = process.argv.slice(2), base = args.includes('--base') ? args[args.indexOf('--base') + 1] : 'https://africanmarketos.com';
 const origin = new URL(base); assert.equal(origin.protocol, 'https:'); assert.equal(origin.pathname, '/');
@@ -25,10 +26,9 @@ async function check(name, run) {
   catch (error) { failures.push({name, error:error.message.split('\n')[0].slice(0, 300)}); checks.push({name, passed:false}); }
 }
 
-// The newest published release is the one production must be serving.
-const releases = fs.readdirSync(path.join(repo, 'release-evidence')).map(dir => path.join(repo, 'release-evidence', dir, 'deployment.json')).filter(fs.existsSync)
-  .map(file => JSON.parse(fs.readFileSync(file, 'utf8'))).filter(d => d.deployment_revision && d.verified_at).sort((a, b) => Date.parse(b.verified_at) - Date.parse(a.verified_at));
-const expectedRevision = args.includes('--expect-revision') ? args[args.indexOf('--expect-revision') + 1] : releases[0]?.deployment_revision;
+// The newest published release is the one production must be serving (ordering rules in releases.mjs).
+const releases = loadReleases(repo), newest = newestRelease(releases);
+const expectedRevision = args.includes('--expect-revision') ? args[args.indexOf('--expect-revision') + 1] : newest?.revision;
 
 const CONTRACTS = ['/v1/authority-chain/contract', '/v1/review-cases/contract', '/v1/review-sandbox/contract', '/v1/key-ceremony/status', '/v1/key-ceremony/contract', '/v1/authority-conformance/contract', '/v1/reviewer-attestations/contract'];
 const responses = {};
@@ -44,8 +44,9 @@ await check('public contract routes answer 200 with no-store', async () => {
 await check('one serving revision, equal to the newest published release', async () => {
   const served = [...new Set(revisions.values())];
   assert.equal(served.length, 1, 'mixed revisions: ' + JSON.stringify(Object.fromEntries(revisions)));
-  assert.equal(served[0], expectedRevision, 'production serves ' + served[0] + ' but the newest release evidence is ' + expectedRevision);
-  return {revision:served[0]};
+  assert(expectedRevision, 'no release record found under release-evidence/');
+  const verdict = servingVerdict(served[0], releases, expectedRevision); assert(verdict.ok, verdict.reason);
+  return {revision:served[0], release_record:newest && newest.revision === expectedRevision ? newest.file : null, ordered_by:newest?.time_source || null};
 });
 const openapi = await probe('/v1/openapi.json');
 await check('the generated governance client matches the live contract', async () => {
