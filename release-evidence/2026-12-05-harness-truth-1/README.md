@@ -23,6 +23,7 @@ Engine decisions did not change: every earlier suite was rerun live on this buil
 | `ordered-report.json`, `transport-summary.json` | Reconnect session summary and the no-retry transport runs |
 | `postdeploy-summary.json` | Exit status of every suite |
 | `deployment-verification.json`, `deployment-time.json` | Provider verification of this deployment, and the provider's deployment time |
+| `digest-delivery-live.json` | The first digest delivery record on this build, read from the key-value store after the 06:00 UTC cycle on 6 December |
 
 **New check passed.** `harness-truth-live.json` passed 6 of 6 on production after the deploy. It ran from the team network (Uganda) and read the stored lead-gen events back from the key-value store:
 
@@ -33,7 +34,7 @@ Engine decisions did not change: every earlier suite was rerun live on this buil
 - Two runs of the public Postman workflow on GitHub runners in the United States each made 5 sandbox calls, and all 10 were stored with `ci_likely: true`. Run 47570498502 ran on the pull request before the deploy; the build it hit already recognised `mvr-public-contract-ci`. Run 47573559497 was started by hand at 21:51:41 UTC, after the deploy.
 - The Worker's only operator digest destination is the plain-text alert form setting (host `formspree.io`). The WordPress lead bridge is a separate secret setting for lead alerts, which digests skip. Its value was not read.
 
-**Digest delivery.** The operator's mailbox received the daily digest every morning from 26 September to 5 December 2026, except for the digests for 25–30 October. In that window the alert form service reported that the monthly submission limit was reached. Repeated reconciliation alerts had used up that limit. This build caps them, and records each durable digest delivery again. The first record on this build is written by the 06:00 UTC cycle after the deploy. It will be added to this folder as `digest-delivery-live.json`, read from the key-value store.
+**Digest delivery.** The operator's mailbox received the daily digest every morning from 26 September to 5 December 2026, except for the digests for 25–30 October. In that window the alert form service reported that the monthly submission limit was reached. Repeated reconciliation alerts had used up that limit. This build caps them, and records each durable digest delivery again. The first record on this build was written by the 06:00 UTC cycle on 6 December. `digest-delivery-live.json`, read from the key-value store at 06:12 UTC, passed 3 of 3: the digest for 5 December reached its destination (host `formspree.io`) with HTTP 200 on attempt 1, and the record names the WordPress lead bridge as excluded, with the reason (`lead_only_receiver`).
 
 **Independent audit passed.** The reviewer's kit, unmodified, checked the live register JSON against its baseline and printed "PASS: 9 editions, 1989 row appearances, 12 PDF hashes."
 
